@@ -34,13 +34,15 @@ Por isso a arquitetura desenhada **em detalhe** é a do MVP, que é o sistema qu
 
 ## Como ler os diagramas
 
+Os diagramas usam as cores do app ([identidade visual](../../design/identidade-visual.md)). Cada diagrama traz a própria legenda, como o modelo C4 recomenda.
+
 | Cor | Tipo | O que é |
 |---|---|---|
-| Azul-escuro, com "cabeça" | **[Pessoa]** | Quem usa ou opera o sistema |
-| Azul | **[Sistema]** | O SkySpell, o sistema em foco |
-| Azul-médio | **[Container]** | Uma parte do SkySpell que guarda dados ou faz algo (aqui: documentos, arquivos e uma planilha) |
-| Azul-claro | Registro | No fluxo dinâmico, o que entra na planilha |
-| Cinza | **[Sistema externo]** | Algo de fora que o SkySpell usa, como o WhatsApp |
+| Cinza-escuro, com "cabeça" | **[Pessoa]** | Quem usa ou opera o sistema |
+| Verde-limão | **[Sistema]** | O SkySpell, o sistema em foco |
+| Branco com contorno cinza | **[Container]** | Uma parte do SkySpell que guarda dados ou faz algo (aqui: documentos, arquivos e uma planilha) |
+| Cinza-claro | **[Sistema externo]** | Algo de fora que o SkySpell usa, como o WhatsApp |
+| Cinza-claro, no fluxo | Registro | No fluxo dinâmico, o que entra na planilha |
 | Contorno tracejado | **Hipótese** | Ainda não decidido |
 | Moldura tracejada | Fronteira | O que está dentro dela é do SkySpell |
 
@@ -115,4 +117,4 @@ Os diagramas são gerados por um script, [`tools/diagramas.py`](../../tools/diag
 python3 tools/diagramas.py
 ```
 
-Os SVG saem em `docs/arquitetura/img/`. Decisão em [ADR-0004](../decisoes/ADR-0004-diagramas-c4-em-svg.md).
+Os SVG saem em `docs/arquitetura/img/`. As cores ficam num bloco só, no início do script. Decisões em [ADR-0004](../decisoes/ADR-0004-diagramas-c4-em-svg.md) (SVG gerado por script) e [ADR-0005](../decisoes/ADR-0005-cores-da-identidade-do-app.md) (cores do app).
