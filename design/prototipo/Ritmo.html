@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SkySpell · 3 · Camada 2: Ritmo</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:"Inter",system-ui,sans-serif;color:#0D0D0D;background:#FFFFFF}
+a{color:#0D0D0D}a:hover{color:#5E5E5E}
+.hl{background:linear-gradient(transparent 14%,#DFFF00 14%,#DFFF00 90%,transparent 90%);padding:0 4px;border-radius:3px}
+button{font-family:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid #0D0D0D;outline-offset:3px}
+</style>
+
+<style>
+html{background:#F5F5F5}body{background:#F5F5F5!important}
+.barra{max-width:390px;margin:16px auto 8px;display:flex;align-items:center;justify-content:space-between;gap:8px;font:600 13px Inter,system-ui,sans-serif;color:#5E5E5E}
+.barra a{color:#0D0D0D;text-decoration:none;border:1px solid #C7C7C7;border-radius:999px;padding:6px 12px;background:#fff}.barra .setas{display:flex;gap:6px}
+#app{width:390px;max-width:100%;margin:0 auto 24px;box-shadow:0 1px 3px rgba(0,0,0,.08),0 8px 24px rgba(0,0,0,.06);border-radius:28px;overflow:hidden;background:#fff}
+.embutida .barra{display:none}.embutida #app{margin:0;border-radius:0;box-shadow:none}
+</style></head><body>
+<script>if(window!==window.top)document.body.classList.add("embutida")</script>
+<nav class="barra"><a href="index.html">Todas as telas</a><span>3 · Camada 2: Ritmo</span><span class="setas"><a href="Escuta.html" aria-label="Tela anterior">←</a><a href="Ditado.html" aria-label="Próxima tela">→</a></span></nav>
+<div id="app"></div>
+<template id="tpl">
+
+<div style="width:390px;height:844px;box-sizing:border-box;padding:24px;display:flex;flex-direction:column;gap:18px;background:#FFFFFF">
+  <div style="display:flex;align-items:center;gap:12px">
+    <a href="Escuta.html" aria-label="Voltar" style="width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:9999px;border:1px solid #E5E5E5;text-decoration:none">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>
+    </a>
+    <div style="flex:1;display:flex;flex-direction:column;gap:6px">
+      <div style="font-size:12px;font-weight:500;letter-spacing:0.12em;color:#5E5E5E">CAMADA 2 DE 4 · RITMO</div>
+      <div style="height:4px;background:#E5E5E5;border-radius:9999px"><div style="width:50%;height:4px;background:#0D0D0D;border-radius:9999px"></div></div>
+    </div>
+  </div>
+
+  <h1 style="margin:0;font-size:28px;line-height:1.12;font-weight:900;letter-spacing:-0.03em">Ouça o <span class="hl">ritmo</span>, não só as palavras</h1>
+
+  <div style="border:1px solid #E5E5E5;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:14px">
+    <p style="margin:0;line-height:1.5"><span style="font-size:17px;color:#5E5E5E">I was gonna</span> <span style="font-size:26px;font-weight:900">call</span> <span style="font-size:17px;color:#5E5E5E">you, but I</span> <span style="font-size:26px;font-weight:900">forgot</span><span style="font-size:17px;color:#5E5E5E">.</span></p>
+    <div style="font-size:13px;line-height:1.5;color:#5E5E5E">Palavras grandes levam a força. As pequenas ficam fracas e se juntam: <em>but I</em> soa quase como uma palavra só.</div>
+    <button type="button" onClick="{{listen}}" style="height:44px;border-radius:9999px;border:1px solid #C7C7C7;background:#FFFFFF;font-size:14px;font-weight:600;color:#0D0D0D;display:flex;align-items:center;justify-content:center;gap:8px">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M8 5l11 7-11 7z"></path></svg>{{listenLabel}}
+    </button>
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:8px">
+    <div style="font-size:12px;font-weight:500;letter-spacing:0.12em;color:#5E5E5E">PRESTE ATENÇÃO EM</div>
+    <div style="display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:1.4">
+      <div><strong>1.</strong> Quais palavras se destacam</div>
+      <div><strong>2.</strong> Quais palavras se juntam</div>
+      <div><strong>3.</strong> Onde a voz sobe ou desce</div>
+    </div>
+  </div>
+
+  <div style="background:#F5F5F5;border-radius:16px;padding:16px;display:flex;align-items:center;gap:14px">
+    <button type="button" onClick="{{record}}" aria-label="{{recLabel}}" style="width:56px;height:56px;flex:none;border-radius:9999px;border:none;background:{{recBg}};color:{{recInk}};display:flex;align-items:center;justify-content:center">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v3"></path></svg>
+    </button>
+    <div role="status" style="font-size:14px;line-height:1.45">{{recText}}</div>
+  </div>
+
+  <a href="Ditado.html" style="margin-top:auto;display:flex;align-items:center;justify-content:center;gap:8px;height:52px;border-radius:9999px;background:#0D0D0D;color:#FFFFFF;text-decoration:none;font-size:16px;font-weight:700">Ir para o ditado
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+  </a>
+</div>
+</template>
+<script src="js/dclogic.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { rec: 'idle', heard: 0 }; }
+  renderVals() {
+    const r = this.state.rec;
+    const next = r === 'idle' ? 'recording' : r === 'recording' ? 'saved' : 'recording';
+    const texts = {
+      idle: 'Grave a frase do seu jeito. A primeira gravação fica guardada no seu Dossiê, para você comparar depois.',
+      recording: 'Gravando… toque de novo para parar.',
+      saved: 'Gravação 1 salva no Dossiê. Dica: deixe "call" e "forgot" mais fortes e o resto mais leve.'
+    };
+    return {
+      listen: () => this.setState({ heard: this.state.heard + 1 }),
+      listenLabel: this.state.heard ? 'Ouvir de novo (' + this.state.heard + ')' : 'Ouvir a frase',
+      record: () => this.setState({ rec: next }),
+      recLabel: r === 'recording' ? 'Parar gravação' : 'Gravar a frase',
+      recBg: r === 'recording' ? '#DFFF00' : '#0D0D0D',
+      recInk: r === 'recording' ? '#0D0D0D' : '#FFFFFF',
+      recText: texts[r]
+    };
+  }
+}
+
+const comp=new Component({});</script>
+<script src="js/telas.js"></script>
+</body></html>

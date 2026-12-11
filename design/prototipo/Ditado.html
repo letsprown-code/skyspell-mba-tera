@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SkySpell · 4 · Camada 3: Ditado</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:"Inter",system-ui,sans-serif;color:#0D0D0D;background:#FFFFFF}
+a{color:#0D0D0D}a:hover{color:#5E5E5E}
+.hl{background:linear-gradient(transparent 14%,#DFFF00 14%,#DFFF00 90%,transparent 90%);padding:0 4px;border-radius:3px}
+button,textarea{font-family:inherit}button{cursor:pointer}
+button:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid #0D0D0D;outline-offset:3px}
+@keyframes boia{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes sombra{0%,100%{transform:scaleX(1);opacity:1}50%{transform:scaleX(0.8);opacity:0.6}}
+.boia{animation:boia 3.2s ease-in-out infinite}.sombra{transform-origin:200px 288px;animation:sombra 3.2s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.boia,.sombra{animation:none}}
+</style>
+
+<style>
+html{background:#F5F5F5}body{background:#F5F5F5!important}
+.barra{max-width:390px;margin:16px auto 8px;display:flex;align-items:center;justify-content:space-between;gap:8px;font:600 13px Inter,system-ui,sans-serif;color:#5E5E5E}
+.barra a{color:#0D0D0D;text-decoration:none;border:1px solid #C7C7C7;border-radius:999px;padding:6px 12px;background:#fff}.barra .setas{display:flex;gap:6px}
+#app{width:390px;max-width:100%;margin:0 auto 24px;box-shadow:0 1px 3px rgba(0,0,0,.08),0 8px 24px rgba(0,0,0,.06);border-radius:28px;overflow:hidden;background:#fff}
+.embutida .barra{display:none}.embutida #app{margin:0;border-radius:0;box-shadow:none}
+</style></head><body>
+<script>if(window!==window.top)document.body.classList.add("embutida")</script>
+<nav class="barra"><a href="index.html">Todas as telas</a><span>4 · Camada 3: Ditado</span><span class="setas"><a href="Ritmo.html" aria-label="Tela anterior">←</a><a href="Uso.html" aria-label="Próxima tela">→</a></span></nav>
+<div id="app"></div>
+<template id="tpl">
+
+<div style="width:390px;height:844px;box-sizing:border-box;padding:24px;display:flex;flex-direction:column;gap:16px;background:#FFFFFF">
+  <div style="display:flex;align-items:center;gap:12px">
+    <a href="Ritmo.html" aria-label="Voltar" style="width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:9999px;border:1px solid #E5E5E5;text-decoration:none">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>
+    </a>
+    <div style="flex:1;display:flex;flex-direction:column;gap:6px">
+      <div style="font-size:12px;font-weight:500;letter-spacing:0.12em;color:#5E5E5E">CAMADA 3 DE 4 · DITADO</div>
+      <div style="height:4px;background:#E5E5E5;border-radius:9999px"><div style="width:75%;height:4px;background:#0D0D0D;border-radius:9999px"></div></div>
+    </div>
+  </div>
+
+  <h1 style="margin:0;font-size:28px;line-height:1.12;font-weight:900;letter-spacing:-0.03em">Ouça e <span class="hl">escreva</span></h1>
+
+  <div style="display:flex;gap:8px">
+    <button type="button" style="flex:1;height:48px;border-radius:9999px;border:none;background:#0D0D0D;color:#FFFFFF;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:8px">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M8 5l11 7-11 7z"></path></svg>Ouvir
+    </button>
+    <button type="button" style="flex:1;height:48px;border-radius:9999px;border:1px solid #C7C7C7;background:#FFFFFF;color:#0D0D0D;font-size:14px;font-weight:600">Devagar</button>
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:6px">
+    <label for="ditado" style="font-size:13px;font-weight:600;color:#5E5E5E">O que você ouviu</label>
+    <textarea id="ditado" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" value="{{text}}" onInput="{{type}}" style="height:72px;box-sizing:border-box;resize:none;border:1.5px solid #0D0D0D;border-radius:16px;padding:12px 14px;font-size:17px;line-height:1.4;color:#0D0D0D"></textarea>
+    <div style="font-size:12px;color:#5E5E5E">Corretor automático desligado: aqui o erro é informação.</div>
+  </div>
+
+  <sc-if value="{{notChecked}}" hint-placeholder-val="{{ true }}">
+    <button type="button" onClick="{{check}}" style="height:52px;border-radius:9999px;border:1.5px solid #0D0D0D;background:#FFFFFF;color:#0D0D0D;font-size:16px;font-weight:700">Corrigir</button>
+  </sc-if>
+
+  <sc-if value="{{checked}}" hint-placeholder-val="{{ false }}">
+    <div style="display:flex;flex-direction:column;gap:10px">
+      <div style="border:1px solid #E5E5E5;border-radius:16px;padding:12px 14px;display:flex;flex-direction:column;gap:4px">
+        <div style="font-size:12px;font-weight:500;letter-spacing:0.12em;color:#5E5E5E">O ÁUDIO DIZIA</div>
+        <div style="font-size:17px;font-weight:700">I have <span class="hl">a lot of</span> work on <span class="hl">Monday</span>.</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <div style="display:flex;gap:10px;align-items:flex-start;background:#F5F5F5;border-radius:12px;padding:10px 12px">
+          <div style="flex:none;font-size:11px;font-weight:700;letter-spacing:0.08em;background:#0D0D0D;color:#FFFFFF;border-radius:9999px;padding:4px 8px">SEGMENTAÇÃO</div>
+          <div style="font-size:13px;line-height:1.45"><strong>alota → a lot of.</strong> As palavras fracas se juntam na fala. Treino: ouvir onde uma palavra termina.</div>
+        </div>
+        <div style="display:flex;gap:10px;align-items:flex-start;background:#F5F5F5;border-radius:12px;padding:10px 12px">
+          <div style="flex:none;font-size:11px;font-weight:700;letter-spacing:0.08em;background:#0D0D0D;color:#FFFFFF;border-radius:9999px;padding:4px 8px">PORTUGUÊS</div>
+          <div style="font-size:13px;line-height:1.45"><strong>monday → Monday.</strong> Em inglês, dias da semana levam maiúscula. Em português, não.</div>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px"><svg role="img" aria-label="Sky curiosa, sem drama" viewBox="0 0 400 300" width="64" height="48" style="flex:none"><g class="boia"><path d="M186 74 l-6 -24" stroke="#0D0D0D" stroke-width="5" stroke-linecap="round"></path><circle cx="179" cy="44" r="7" fill="#DFFF00" stroke="#0D0D0D" stroke-width="4"></circle><path d="M114 164 q-24 6 -30 -14 M288 164 q24 6 30 -14" fill="none" stroke="#0D0D0D" stroke-width="5" stroke-linecap="round"></path><path d="M110 190 A40 40 0 0 1 120 112 A56 56 0 0 1 222 86 A46 46 0 0 1 296 118 A38 38 0 0 1 292 190 Q200 202 110 190 Z" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="5" stroke-linejoin="round"></path><rect x="150" y="120" width="100" height="50" rx="22" fill="#0D0D0D"></rect><rect x="172" y="134" width="14" height="20" rx="7" fill="#DFFF00"></rect><rect x="214" y="142" width="14" height="6" rx="3" fill="#DFFF00"></rect><text x="318" y="96" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="40" font-weight="900" fill="#0D0D0D">?</text></g></svg><div style="font-size:13px;line-height:1.45;color:#5E5E5E">5 de 7 palavras certas. Os 2 erros foram para o seu Caderno: amanhã eles voltam primeiro.</div></div>
+    </div>
+  </sc-if>
+
+  <a href="Uso.html" style="margin-top:auto;display:flex;align-items:center;justify-content:center;gap:8px;height:52px;border-radius:9999px;background:#0D0D0D;color:#FFFFFF;text-decoration:none;font-size:16px;font-weight:700">Continuar
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+  </a>
+</div>
+</template>
+<script src="js/dclogic.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { text: 'I have alota work on monday', checked: false }; }
+  renderVals() {
+    return {
+      text: this.state.text,
+      type: (e) => this.setState({ text: e.target.value }),
+      checked: this.state.checked,
+      notChecked: !this.state.checked,
+      check: () => this.setState({ checked: true })
+    };
+  }
+}
+
+const comp=new Component({});</script>
+<script src="js/telas.js"></script>
+</body></html>
