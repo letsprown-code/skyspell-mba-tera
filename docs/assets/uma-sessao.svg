@@ -3,68 +3,68 @@
   <desc id="d">Quatro passos: check-in de memória (1 min), ditado (4 min), correção com o tipo do erro (até 1 dia depois) e Termômetro (30 s). O Termômetro e os erros mudam a próxima sessão.</desc>
   <defs>
     <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#5b7896"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="#8A8A8A"/>
     </marker>
   </defs>
   <rect width="1200" height="400" rx="20" fill="#ffffff"/>
-  <rect x="0.5" y="0.5" width="1199" height="399" rx="20" fill="none" stroke="#d9e4ef"/>
+  <rect x="0.5" y="0.5" width="1199" height="399" rx="20" fill="none" stroke="#E5E5E5"/>
 
-  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <text x="48" y="58" font-size="26" font-weight="800" fill="#0b2f55">Uma sessão, de 7 a 10 minutos</text>
-    <text x="48" y="86" font-size="16" fill="#5b7896">No WhatsApp, 3 vezes por semana. O que a pessoa erra e o que ela sente mudam a próxima sessão.</text>
+  <g font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="48" y="58" font-size="26" font-weight="800" fill="#0D0D0D">Uma sessão, de 7 a 10 minutos</text>
+    <text x="48" y="86" font-size="16" fill="#5E5E5E">No WhatsApp, 3 vezes por semana. O que a pessoa erra e o que ela sente mudam a próxima sessão.</text>
 
     <!-- cartões -->
     <g>
-      <rect x="40" y="122" width="250" height="176" rx="16" fill="#e8f1fb"/>
-      <text x="64" y="160" font-size="13" font-weight="800" fill="#1168bd" letter-spacing="1.5">1 · CHECK-IN</text>
-      <text x="64" y="190" font-size="20" font-weight="800" fill="#0b2f55">Memória</text>
-      <text x="64" y="222" font-size="14" fill="#33475b">3 palavras do Caderno</text>
-      <text x="64" y="242" font-size="14" fill="#33475b">de Erros em áudio.</text>
-      <text x="64" y="262" font-size="14" fill="#33475b">A pessoa escreve.</text>
-      <rect x="216" y="140" width="56" height="24" rx="12" fill="#1168bd"/>
+      <rect x="40" y="122" width="250" height="176" rx="16" fill="#F5F5F5"/>
+      <text x="64" y="160" font-size="13" font-weight="800" fill="#5E5E5E" letter-spacing="1.5">1 · CHECK-IN</text>
+      <text x="64" y="190" font-size="20" font-weight="800" fill="#0D0D0D">Memória</text>
+      <text x="64" y="222" font-size="14" fill="#0D0D0D">3 palavras do Caderno</text>
+      <text x="64" y="242" font-size="14" fill="#0D0D0D">de Erros em áudio.</text>
+      <text x="64" y="262" font-size="14" fill="#0D0D0D">A pessoa escreve.</text>
+      <rect x="216" y="140" width="56" height="24" rx="12" fill="#5E5E5E"/>
       <text x="244" y="157" font-size="12" font-weight="800" fill="#ffffff" text-anchor="middle">1 min</text>
     </g>
-    <line x1="292" y1="210" x2="318" y2="210" stroke="#5b7896" stroke-width="2.5" marker-end="url(#seta)"/>
+    <line x1="292" y1="210" x2="318" y2="210" stroke="#8A8A8A" stroke-width="2.5" marker-end="url(#seta)"/>
     <g>
-      <rect x="322" y="122" width="270" height="176" rx="16" fill="#1168bd"/>
-      <text x="346" y="160" font-size="13" font-weight="800" fill="#cfe3f8" letter-spacing="1.5">2 · DITADO</text>
+      <rect x="322" y="122" width="270" height="176" rx="16" fill="#5E5E5E"/>
+      <text x="346" y="160" font-size="13" font-weight="800" fill="#E5E5E5" letter-spacing="1.5">2 · DITADO</text>
       <text x="346" y="190" font-size="20" font-weight="800" fill="#ffffff">Ouvir e escrever</text>
       <text x="346" y="222" font-size="14" fill="#ffffff">2 frases curtas: áudio normal</text>
       <text x="346" y="242" font-size="14" fill="#ffffff">e devagar. Escreve com o</text>
       <text x="346" y="262" font-size="14" fill="#ffffff">corretor do celular desligado.</text>
       <rect x="518" y="140" width="56" height="24" rx="12" fill="#ffffff"/>
-      <text x="546" y="157" font-size="12" font-weight="800" fill="#1168bd" text-anchor="middle">4 min</text>
+      <text x="546" y="157" font-size="12" font-weight="800" fill="#5E5E5E" text-anchor="middle">4 min</text>
     </g>
-    <line x1="594" y1="210" x2="620" y2="210" stroke="#5b7896" stroke-width="2.5" marker-end="url(#seta)"/>
+    <line x1="594" y1="210" x2="620" y2="210" stroke="#8A8A8A" stroke-width="2.5" marker-end="url(#seta)"/>
     <g>
-      <rect x="624" y="122" width="270" height="176" rx="16" fill="#e8f1fb"/>
-      <text x="648" y="160" font-size="13" font-weight="800" fill="#1168bd" letter-spacing="1.5">3 · CORREÇÃO</text>
-      <text x="648" y="190" font-size="20" font-weight="800" fill="#0b2f55">O porquê do erro</text>
-      <rect x="648" y="208" width="72" height="24" rx="12" fill="#ffffff" stroke="#438dd5"/>
-      <text x="684" y="225" font-size="12" font-weight="700" fill="#0b4884" text-anchor="middle">Ouvido</text>
-      <rect x="726" y="208" width="88" height="24" rx="12" fill="#ffffff" stroke="#438dd5"/>
-      <text x="770" y="225" font-size="12" font-weight="700" fill="#0b4884" text-anchor="middle">Português</text>
-      <rect x="820" y="208" width="62" height="24" rx="12" fill="#ffffff" stroke="#438dd5"/>
-      <text x="851" y="225" font-size="12" font-weight="700" fill="#0b4884" text-anchor="middle">Juntou</text>
-      <text x="648" y="262" font-size="14" fill="#33475b">Resposta em português,</text>
-      <text x="648" y="282" font-size="14" fill="#33475b">feita pelo time.</text>
-      <rect x="784" y="140" width="92" height="24" rx="12" fill="#1168bd"/>
+      <rect x="624" y="122" width="270" height="176" rx="16" fill="#F5F5F5"/>
+      <text x="648" y="160" font-size="13" font-weight="800" fill="#5E5E5E" letter-spacing="1.5">3 · CORREÇÃO</text>
+      <text x="648" y="190" font-size="20" font-weight="800" fill="#0D0D0D">O porquê do erro</text>
+      <rect x="648" y="208" width="72" height="24" rx="12" fill="#ffffff" stroke="#8A8A8A"/>
+      <text x="684" y="225" font-size="12" font-weight="700" fill="#0D0D0D" text-anchor="middle">Ouvido</text>
+      <rect x="726" y="208" width="88" height="24" rx="12" fill="#ffffff" stroke="#8A8A8A"/>
+      <text x="770" y="225" font-size="12" font-weight="700" fill="#0D0D0D" text-anchor="middle">Português</text>
+      <rect x="820" y="208" width="62" height="24" rx="12" fill="#ffffff" stroke="#8A8A8A"/>
+      <text x="851" y="225" font-size="12" font-weight="700" fill="#0D0D0D" text-anchor="middle">Juntou</text>
+      <text x="648" y="262" font-size="14" fill="#0D0D0D">Resposta em português,</text>
+      <text x="648" y="282" font-size="14" fill="#0D0D0D">feita pelo time.</text>
+      <rect x="784" y="140" width="92" height="24" rx="12" fill="#5E5E5E"/>
       <text x="830" y="157" font-size="12" font-weight="800" fill="#ffffff" text-anchor="middle">até 1 dia</text>
     </g>
-    <line x1="896" y1="210" x2="922" y2="210" stroke="#5b7896" stroke-width="2.5" marker-end="url(#seta)"/>
+    <line x1="896" y1="210" x2="922" y2="210" stroke="#8A8A8A" stroke-width="2.5" marker-end="url(#seta)"/>
     <g>
-      <rect x="926" y="122" width="234" height="176" rx="16" fill="#fff4d6"/>
-      <text x="950" y="160" font-size="13" font-weight="800" fill="#8a6500" letter-spacing="1">4 · TERMÔMETRO</text>
-      <text x="950" y="190" font-size="20" font-weight="800" fill="#4d3800">Como foi?</text>
-      <text x="950" y="222" font-size="14" fill="#4d3800">Fácil, moderado ou</text>
-      <text x="950" y="242" font-size="14" fill="#4d3800">difícil, e onde travou.</text>
-      <rect x="1100" y="140" width="46" height="24" rx="12" fill="#b38600"/>
-      <text x="1123" y="157" font-size="12" font-weight="800" fill="#ffffff" text-anchor="middle">30 s</text>
+      <rect x="926" y="122" width="234" height="176" rx="16" fill="#F7FFBF"/>
+      <text x="950" y="160" font-size="13" font-weight="800" fill="#5E5E5E" letter-spacing="1">4 · TERMÔMETRO</text>
+      <text x="950" y="190" font-size="20" font-weight="800" fill="#0D0D0D">Como foi?</text>
+      <text x="950" y="222" font-size="14" fill="#0D0D0D">Fácil, moderado ou</text>
+      <text x="950" y="242" font-size="14" fill="#0D0D0D">difícil, e onde travou.</text>
+      <rect x="1100" y="140" width="46" height="24" rx="12" fill="#DFFF00" stroke="#A0B300"/>
+      <text x="1123" y="157" font-size="12" font-weight="800" fill="#0D0D0D" text-anchor="middle">30 s</text>
     </g>
 
     <!-- volta para a próxima sessão -->
-    <path d="M1043 300 C1043 370 165 370 165 304" fill="none" stroke="#b38600" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#seta)"/>
-    <rect x="430" y="346" width="340" height="28" rx="14" fill="#ffffff" stroke="#e8d7a6"/>
-    <text x="600" y="365" font-size="13" font-weight="700" fill="#8a6500" text-anchor="middle">Erros e Termômetro mudam a próxima sessão</text>
+    <path d="M1043 300 C1043 370 165 370 165 304" fill="none" stroke="#A0B300" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#seta)"/>
+    <rect x="430" y="346" width="340" height="28" rx="14" fill="#ffffff" stroke="#C7C7C7"/>
+    <text x="600" y="365" font-size="13" font-weight="700" fill="#5E5E5E" text-anchor="middle">Erros e Termômetro mudam a próxima sessão</text>
   </g>
 </svg>

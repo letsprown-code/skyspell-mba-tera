@@ -6,6 +6,7 @@ Aqui ficam os **protótipos aprovados** e os links para os arquivos de design. R
 
 | O quê | Onde | Situação |
 |---|---|---|
+| [Identidade visual](identidade-visual.md) | Cores, fonte e marca do app | ✅ Em uso nos diagramas e ilustrações |
 | Arquivo do Figma do projeto | **[a definir]** | ⬜ |
 | Protótipo do app | — | ⏸️ Pausado até a decisão da semana 5 do MVP ([ADR-0001](../docs/decisoes/ADR-0001-mvp-magico-de-oz-antes-do-app.md)) |
 

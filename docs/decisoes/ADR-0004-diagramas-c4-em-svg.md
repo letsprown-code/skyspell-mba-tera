@@ -2,7 +2,7 @@
 
 [← Decisões](README.md)
 
-- **Situação:** Aceito
+- **Situação:** Aceito. As cores do item 1 foram trocadas pelas do app no [ADR-0005](ADR-0005-cores-da-identidade-do-app.md).
 - **Data:** 11/12/2026
 - **Substitui:** os itens 3 e 4 do [ADR-0003](ADR-0003-c4-em-mermaid.md) (diagramas em Mermaid). O resto do ADR-0003 continua valendo.
 

@@ -13,7 +13,8 @@ Decisões de arquitetura ou de tecnologia também ganham um **ADR** (Architectur
 | [ADR-0001](ADR-0001-mvp-magico-de-oz-antes-do-app.md) | MVP Mágico de Oz antes do app | Aceito |
 | [ADR-0002](ADR-0002-pwa-antes-das-lojas.md) | PWA antes das lojas | Aceito |
 | [ADR-0003](ADR-0003-c4-em-mermaid.md) | Arquitetura em C4, escrita em Mermaid | Aceito; itens 3 e 4 substituídos pelo ADR-0004 |
-| [ADR-0004](ADR-0004-diagramas-c4-em-svg.md) | Diagramas C4 em SVG, gerados por script | Aceito |
+| [ADR-0004](ADR-0004-diagramas-c4-em-svg.md) | Diagramas C4 em SVG, gerados por script | Aceito; cores do item 1 atualizadas pelo ADR-0005 |
+| [ADR-0005](ADR-0005-cores-da-identidade-do-app.md) | Diagramas e ilustrações com as cores do app | Aceito |
 
 ## Registro de decisões
 
@@ -35,3 +36,4 @@ Decisões de arquitetura ou de tecnologia também ganham um **ADR** (Architectur
 | 11/12/2026 | Este repositório público é a **versão oficial do produto** no projeto do MBA | Uma fonte só, sem versões desatualizadas |
 | 11/12/2026 | Arquitetura em C4, níveis 1 e 2 agora; nível 3 depois do MVP | [ADR-0003](ADR-0003-c4-em-mermaid.md) |
 | 11/12/2026 | Diagramas C4 em SVG com raias no fluxo dinâmico, no lugar do Mermaid. Substitui os itens 3 e 4 do ADR-0003 | [ADR-0004](ADR-0004-diagramas-c4-em-svg.md) |
+| 11/12/2026 | Diagramas e ilustrações usam as cores do app (Let's Code Design System), com cinza no lugar do preto | [ADR-0005](ADR-0005-cores-da-identidade-do-app.md) |
