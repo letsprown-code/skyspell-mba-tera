@@ -1,8 +1,10 @@
 # SkySpell · Projeto do MBA Tera
 
-> 🚧 **Em construção.** A estrutura completa do projeto (etapas, decisões e diagramas C4) vai entrar aqui aos poucos.
+![SkySpell: inglês para adultos brasileiros, inspirado na alfabetização](docs/assets/capa.svg)
 
-Projeto em grupo do **MBA em Liderança e Estratégia de Produtos Digitais na Era da IA** da [Tera](https://somostera.com), Turma 9 (2026). Tema escolhido: case **Edtech**, com a abordagem de criar um produto novo.
+Projeto em grupo do **MBA em Liderança e Estratégia de Produtos Digitais na Era da IA** da [Tera](https://somostera.com), Turma 9 (2026). Tema: case **Edtech**, com a abordagem de criar um produto novo.
+
+> **Etapa atual:** Discovery. Entrevistas e preparação do MVP Mágico de Oz. O app só vem depois da validação.
 
 ## O problema
 
@@ -10,15 +12,31 @@ Muitos adultos brasileiros estudam inglês por anos e continuam travando: esquec
 
 ## A ideia
 
-O SkySpell ensina inglês do jeito que a gente aprendeu a ler e escrever: do pequeno ao grande (sons e letras, palavras, frases), escrevendo o tempo todo, com ditado.
+O SkySpell ensina inglês do jeito que a gente aprendeu a ler e escrever: do pequeno ao grande (sons e letras, palavras, frases), escrevendo o tempo todo, com ditado. É um app **"vivo"**: se ajusta à próxima etapa de cada pessoa e usa o feedback de quem estuda para melhorar a tarefa, o conteúdo e o próprio produto.
 
-Hipóteses de diferencial, ainda **a validar** com usuários reais:
+Hipóteses de diferencial, ainda **a validar**:
 
-1. **Explica o tipo de erro:** não ouviu, escreveu com a regra do português ou juntou as palavras. O próximo exercício ataca essa causa.
-2. **Termômetro:** no fim de cada atividade, a pessoa diz como se saiu, e o app cruza isso com o que ela acertou de fato para ajustar a próxima tarefa.
-3. **Memória de verdade:** o progresso é medido pelo que a pessoa ainda escreve certo dias depois. Pontos e ofensiva não entram na conta.
+1. **O erro de quem pensa em português:** o ditado mostra se a pessoa não ouviu, escreveu com a regra do português ou juntou as palavras, e o próximo exercício ataca essa causa.
+2. **O porquê do Termômetro:** a pessoa diz como se saiu e por quê, e o app cruza isso com o que ela acertou de fato.
+3. **Evolução real:** o progresso é medido pelo que a pessoa ainda escreve certo dias depois. Pontos e ofensiva não entram na conta.
 
-> "Eles se adaptam ao app; o SkySpell se adapta a você."
+![O caminho do projeto: Discovery, MVP Mágico de Oz, decisão da semana 5, app PWA e lojas](docs/assets/caminho-do-projeto.svg)
+
+A ordem vem do que o MBA da Tera ensina: descobrir antes de construir. Por isso a [arquitetura (C4)](docs/arquitetura/README.md) desenha primeiro o MVP, que é o sistema que existe hoje, e o app só depois da decisão da semana 5.
+
+## Navegação
+
+| Onde | O que tem |
+|---|---|
+| [docs/](docs/README.md) | O que já foi decidido: os três atos do One Pager, a arquitetura, as decisões e o glossário |
+| ↳ [Ato I · Contexto e oportunidade](docs/01-contexto-e-oportunidade.md) | Problema, público e concorrentes |
+| ↳ [Ato II · Solução e diferenciais](docs/02-solucao-e-diferenciais.md) | Método, diagnóstico, Termômetro e pilares |
+| ↳ [Ato III · Roadmap e crescimento](docs/03-roadmap-e-crescimento.md) | Ordem do trabalho, MVP, North Star e OKR |
+| ↳ [Arquitetura (C4)](docs/arquitetura/README.md) | Por que a arquitetura começa pelo MVP, contexto, containers, fluxo dinâmico em raias e o app (hipótese) |
+| ↳ [Decisões e ADRs](docs/decisoes/README.md) | O que foi decidido, quando e por quê |
+| [discovery/](discovery/README.md) | O que está em discussão: Matriz CSD, roteiro de entrevista e pendências |
+| [design/](design/README.md) | Links do Figma e protótipos aprovados |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Como trabalhamos: pastas, Git, PRs e o que nunca entra aqui |
 
 ## Grupo
 
@@ -29,16 +47,6 @@ Hipóteses de diferencial, ainda **a validar** com usuários reais:
 - Marcel Felisbino
 - Isabela Pompei Neves
 
-## Como o projeto vai andar
-
-O projeto segue os três atos do One Pager da Tera:
-
-1. Contexto e oportunidade
-2. Solução e diferenciais
-3. Roadmap e crescimento
-
-A ordem de trabalho é a mesma do curso: problema antes da solução, mercado antes do produto, validar antes de crescer.
-
 ## Cuidados com dados
 
-Este repositório é **público**. Não coloque aqui dados pessoais de pessoas entrevistadas, senhas, chaves de API ou qualquer informação sensível.
+Este repositório é **público**. Não coloque aqui dados pessoais de pessoas entrevistadas, senhas, chaves de API ou qualquer informação sigilosa. Detalhes em [CONTRIBUTING.md](CONTRIBUTING.md#o-que-nunca-entra-aqui).
