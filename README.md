@@ -46,6 +46,7 @@ A ordem vem do que o MBA da Tera ensina: descobrir antes de construir. Por isso 
 - Guilherme Jesuino
 - Marcel Felisbino
 - Isabela Pompei Neves
+- Thay
 
 ## Cuidados com dados
 
