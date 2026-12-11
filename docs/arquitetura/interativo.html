@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SkySpell · Arquitetura C4</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FFFFFF,#141414);--bg2:light-dark(#F5F5F5,#1E1E1E);--ink:light-dark(#0D0D0D,#F5F5F5);--mute:light-dark(#5E5E5E,#C7C7C7);--line:light-dark(#E5E5E5,#333)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+</style></head><body>
+<style>
+.topo{background:var(--bg2);border-bottom:1px solid var(--line)}.topo div.in{max-width:1240px;margin:auto;padding:28px 20px;display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:24px;align-items:center}
+.marca{font-weight:800;font-size:15px;letter-spacing:.02em;color:var(--mute)}.marca b{color:var(--ink)}.marca i{font-style:normal;background:#DFFF00;color:#0D0D0D;padding:0 3px;border-radius:2px}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:8px 0 12px}.topo p{margin:0;color:var(--mute);max-width:62ch}
+@media(max-width:640px){.topo div.in{grid-template-columns:1fr}.topo svg{max-width:180px}}
+</style>
+<header class="topo"><div class="in"><div><div class="marca"><b>skyspell</b><i>_</i> · MBA Tera · Turma 9</div>
+<h1>A arquitetura começa pelo MVP</h1>
+<p>Primeiro validar com pessoas reais, depois construir. Por isso o MVP Mágico de Oz está desenhado em detalhe, e o app só aparece como hipótese até a decisão da semana 5. Passe o mouse (ou toque) numa caixa ou seta para destacá-la.</p></div><img src="../assets/sky.svg" alt="A Sky, mascote do SkySpell" width="220">
+</div></header>
+<style>
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;gap:8px;overflow-x:auto;justify-content:safe center}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);min-height:40px;display:inline-flex;align-items:center}
+nav a:hover,nav a:focus-visible,nav a.on{background:#DFFF00;border-color:#A0B300;color:#0D0D0D}
+</style>
+<nav aria-label="Diagramas"><a href="#etapas">Etapas × C4</a><a href="#contexto">1 · Contexto do MVP</a><a href="#containers">2 · Containers do MVP</a><a href="#fluxo">Fluxo dinâmico em raias</a><a href="#app">1 · Contexto do app (hipótese)</a></nav>
+<style>
+main{max-width:1240px;margin:auto;padding:8px 20px 48px}section{padding-top:36px}
+.cab{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h2{margin:0;font-size:24px}
+.desc{color:var(--mute);margin:4px 0 14px;max-width:75ch}.acoes{display:flex;gap:8px;flex-wrap:wrap}
+.acoes button,.acoes a{font:inherit;font-size:14px;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:8px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.acoes button:focus-visible,.acoes a:focus-visible{outline:2px solid #A0B300;outline-offset:2px}
+.quadro{background:#FFFFFF;border:1px solid var(--line);border-radius:16px;padding:12px;overflow:auto}
+.quadro img,.quadro svg{display:block;width:100%;height:auto}.quadro.ampliado svg{width:auto;max-width:none}
+.quadro svg:hover .el{opacity:.28;transition:opacity .15s}.quadro svg .el:hover{opacity:1}
+table{border-collapse:collapse;width:100%;margin-top:14px;font-size:15px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{width:32%;font-weight:700}td{color:var(--mute)}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:28px 20px;border-top:1px solid var(--line)}footer a{color:var(--ink)}
+</style>
+<main><section id="etapas"><div class="cab"><h2>Etapas × C4</h2><div class="acoes"><button type="button" class="zoom" aria-pressed="false">Ampliar</button><a download href="img/cruzamento-etapas-c4.svg">Baixar SVG</a></div></div>
+<p class="desc">Por que a arquitetura começa pelo MVP: cada nível do C4 só é desenhado quando a etapa do projeto chega nele.</p><div class="quadro" data-svg="img/cruzamento-etapas-c4.svg"><img src="img/cruzamento-etapas-c4.svg" alt=""></div><table><tr><th>MVP Mágico de Oz (agora)</th><td>Contexto, containers e fluxo desenhados</td></tr><tr><th>Decisão da semana 5</th><td>Seguir, ajustar ou parar, pelos KRs</td></tr><tr><th>App PWA (depois)</th><td>Só o contexto, como hipótese</td></tr></table></section><section id="contexto"><div class="cab"><h2>1 · Contexto do MVP</h2><div class="acoes"><button type="button" class="zoom" aria-pressed="false">Ampliar</button><a download href="img/n1-contexto-mvp.svg">Baixar SVG</a></div></div>
+<p class="desc">Quem participa do MVP e com o que ele conversa.</p><div class="quadro" data-svg="img/n1-contexto-mvp.svg"><img src="img/n1-contexto-mvp.svg" alt=""></div><table><tr><th>Aluno</th><td>Faz as sessões pelo WhatsApp, sem instalar nada</td></tr><tr><th>Time SkySpell</th><td>Prepara, corrige e mede, à mão</td></tr><tr><th>Azure AI Speech</th><td>Gera os áudios das frases [validar]</td></tr></table></section><section id="containers"><div class="cab"><h2>2 · Containers do MVP</h2><div class="acoes"><button type="button" class="zoom" aria-pressed="false">Ampliar</button><a download href="img/n2-containers-mvp.svg">Baixar SVG</a></div></div>
+<p class="desc">De que partes o MVP é feito. Nenhuma é software próprio: são documentos, arquivos e uma planilha.</p><div class="quadro" data-svg="img/n2-containers-mvp.svg"><img src="img/n2-containers-mvp.svg" alt=""></div><table><tr><th>Roteiro das sessões</th><td>Frases autorais e a ordem de cada sessão</td></tr><tr><th>Biblioteca de áudios</th><td>MP3 de cada frase, normal e devagar</td></tr><tr><th>Planilha do MVP</th><td>Resultados de cada aluno; tem dados pessoais e nunca vai para o repositório</td></tr><tr><th>Regras de diagnóstico</th><td>Ouvido, Português, Juntou, Outro e o Termômetro</td></tr></table></section><section id="fluxo"><div class="cab"><h2>Fluxo dinâmico em raias</h2><div class="acoes"><button type="button" class="zoom" aria-pressed="false">Ampliar</button><a download href="img/fluxo-dinamico-mvp.svg">Baixar SVG</a></div></div>
+<p class="desc">Do convite à decisão da semana 5. Cada raia é um participante; os losangos são decisões.</p><div class="quadro" data-svg="img/fluxo-dinamico-mvp.svg"><img src="img/fluxo-dinamico-mvp.svg" alt=""></div><table><tr><th>Termômetro × acerto</th><td>Achou difícil e errou: explicação nova. Achou fácil e acertou: avança</td></tr><tr><th>Fim da semana 4?</th><td>Se não, volta ao passo 3 (3 sessões por semana)</td></tr><tr><th>Diferencial provado?</th><td>Seguir: app PWA. Ajustar: refaz o MVP. Parar: volta ao Discovery</td></tr></table></section><section id="app"><div class="cab"><h2>1 · Contexto do app (hipótese)</h2><div class="acoes"><button type="button" class="zoom" aria-pressed="false">Ampliar</button><a download href="img/n1-contexto-app.svg">Baixar SVG</a></div></div>
+<p class="desc">Se a decisão for seguir, com o que o app vai conversar. A borda tracejada marca o que ainda é hipótese.</p><div class="quadro" data-svg="img/n1-contexto-app.svg"><img src="img/n1-contexto-app.svg" alt=""></div><table><tr><th>PWA antes das lojas</th><td>Funciona no navegador e instala na tela do celular</td></tr><tr><th>Notificação no iPhone</th><td>Só com o app na Tela de Início</td></tr><tr><th>Modelo de linguagem</th><td>Fornecedor e custo em aberto (D4)</td></tr></table></section></main>
+<footer>Diagramas no modelo C4 (c4model.com), gerados pelo script do repositório. Versão oficial: <a href="https://github.com/letsprown-code/skyspell-mba-tera">github.com/letsprown-code/skyspell-mba-tera</a></footer>
+<script>{
+document.querySelectorAll('.quadro[data-svg]').forEach((q,i)=>fetch(q.dataset.svg).then(r=>r.ok?r.text():Promise.reject()).then(t=>{q.innerHTML=t.replace(/id="ah"/g,'id="ah'+i+'"').replace(/url\(#ah\)/g,'url(#ah'+i+')')}).catch(()=>{}));
+document.querySelectorAll('.zoom').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('section').querySelector('.quadro');const on=q.classList.toggle('ampliado');b.setAttribute('aria-pressed',on);b.textContent=on?'Ajustar à tela':'Ampliar';}));
+const links=[...document.querySelectorAll('nav a')];
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+x.target.id))}),{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('section').forEach(s=>io.observe(s));
+}</script></body></html>

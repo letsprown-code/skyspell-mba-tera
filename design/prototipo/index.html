@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SkySpell · Protótipo navegável</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light}*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#F5F5F5;color:#0D0D0D;font:16px/1.55 Inter,system-ui,sans-serif}
+header{background:#fff;border-bottom:1px solid #E5E5E5}header div{max-width:1240px;margin:auto;padding:28px 20px}
+.marca{font-weight:900;font-size:22px;letter-spacing:-.03em}.marca span{color:#A0B300}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.05;margin:10px 0}h1 mark{background:linear-gradient(transparent 14%,#DFFF00 14%,#DFFF00 90%,transparent 90%);color:inherit;padding:0 4px}
+header p{margin:0;color:#5E5E5E;max-width:70ch}
+main{max-width:1240px;margin:auto;padding:8px 20px 48px}h2{font-size:22px;margin:32px 0 14px}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+.card{display:flex;flex-direction:column;gap:6px;color:inherit;text-decoration:none;background:#fff;border:1px solid #E5E5E5;border-radius:20px;padding:12px}
+.card:hover,.card:focus-visible{border-color:#A0B300;outline:2px solid #DFFF00}
+.mini{width:100%;aspect-ratio:390/844;overflow:hidden;border-radius:14px;background:#fff;position:relative;border:1px solid #F0F0F0}
+.mini iframe{position:absolute;top:0;left:0;width:390px;height:844px;border:0;transform-origin:0 0;pointer-events:none}
+.card strong{font-size:15px}.card span{font-size:13px;color:#5E5E5E}
+footer{text-align:center;color:#5E5E5E;font-size:13px;padding:24px}
+</style></head><body>
+<header><div><div class="marca">skyspell<span>_</span></div>
+<h1>Protótipo <mark>navegável</mark></h1>
+<p>Uma missão completa e o login sem senha. Clique numa tela para abrir e navegue pelos botões e pelas setas. É um protótipo: os botões mudam o estado da tela, mas nada é gravado e não há áudio de verdade.</p></div></header>
+<main><h2>A missão do Dia 1</h2><div class="grade"><a class="card" href="Main.html"><div class="mini"><iframe src="Main.html" title="1 · Boas-vindas e Dia 1" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div><strong>1 · Boas-vindas e Dia 1</strong><span>Objetivo e tempo por dia; sem vidas nem sequência de dias.</span></a><a class="card" href="Escuta.html"><div class="mini"><iframe src="Escuta.html" title="2 · Camada 1: Ouvir" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div><strong>2 · Camada 1: Ouvir</strong><span>Áudio normal e devagar, escolher a palavra ouvida e a ponte fonética.</span></a><a class="card" href="Ritmo.html"><div class="mini"><iframe src="Ritmo.html" title="3 · Camada 2: Ritmo" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div><strong>3 · Camada 2: Ritmo</strong><span>Palavras fortes e fracas na frase; gravar do seu jeito.</span></a><a class="card" href="Ditado.html"><div class="mini"><iframe src="Ditado.html" title="4 · Camada 3: Ditado" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div><strong>4 · Camada 3: Ditado</strong><span>Ouvir e escrever com o corretor desligado; o erro vira diagnóstico.</span></a><a class="card" href="Uso.html"><div class="mini"><iframe src="Uso.html" title="5 · Camada 4: Uso real" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div><strong>5 · Camada 4: Uso real</strong><span>Girar a frase no presente, passado e futuro.</span></a><a class="card" href="Termometro.html"><div class="mini"><iframe src="Termometro.html" title="6 · Termômetro" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div><strong>6 · Termômetro</strong><span>Fácil, moderado ou difícil, e por quê.</span></a><a class="card" href="Radar.html"><div class="mini"><iframe src="Radar.html" title="7 · Radar e Caderno de Erros" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div><strong>7 · Radar e Caderno de Erros</strong><span>Como está o ouvido hoje, som por som.</span></a><a class="card" href="GPS.html"><div class="mini"><iframe src="GPS.html" title="8 · GPS do ciclo" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div><strong>8 · GPS do ciclo</strong><span>Onde a pessoa está e o que falta para o próximo nível.</span></a></div><h2>Entrar sem senha</h2><div class="grade"><a class="card" href="Entrar.html"><div class="mini"><iframe src="Entrar.html" title="L1 · Entrar sem senha" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div><strong>L1 · Entrar sem senha</strong><span>Passkey, código por e-mail, Google ou Apple.</span></a><a class="card" href="Codigo.html"><div class="mini"><iframe src="Codigo.html" title="L2 · Código por e-mail" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div><strong>L2 · Código por e-mail</strong><span>Código de 6 números.</span></a><a class="card" href="ContaPronta.html"><div class="mini"><iframe src="ContaPronta.html" title="L3 · Conta pronta e passkey" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div><strong>L3 · Conta pronta e passkey</strong><span>Criar passkey para a próxima vez.</span></a></div></main>
+<footer>Pausado até a decisão da semana 5 do MVP (ADR-0001). Identidade visual em design/identidade-visual.md.</footer>
+<script>{
+const ajusta=()=>document.querySelectorAll('.mini').forEach(m=>{const f=m.querySelector('iframe');f.style.transform='scale('+(m.clientWidth/390)+')'});
+new ResizeObserver(ajusta).observe(document.body);ajusta();
+}</script></body></html>

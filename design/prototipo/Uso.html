@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SkySpell · 5 · Camada 4: Uso real</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:"Inter",system-ui,sans-serif;color:#0D0D0D;background:#FFFFFF}
+a{color:#0D0D0D}a:hover{color:#5E5E5E}
+.hl{background:linear-gradient(transparent 14%,#DFFF00 14%,#DFFF00 90%,transparent 90%);padding:0 4px;border-radius:3px}
+button{font-family:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid #0D0D0D;outline-offset:3px}
+</style>
+
+<style>
+html{background:#F5F5F5}body{background:#F5F5F5!important}
+.barra{max-width:390px;margin:16px auto 8px;display:flex;align-items:center;justify-content:space-between;gap:8px;font:600 13px Inter,system-ui,sans-serif;color:#5E5E5E}
+.barra a{color:#0D0D0D;text-decoration:none;border:1px solid #C7C7C7;border-radius:999px;padding:6px 12px;background:#fff}.barra .setas{display:flex;gap:6px}
+#app{width:390px;max-width:100%;margin:0 auto 24px;box-shadow:0 1px 3px rgba(0,0,0,.08),0 8px 24px rgba(0,0,0,.06);border-radius:28px;overflow:hidden;background:#fff}
+.embutida .barra{display:none}.embutida #app{margin:0;border-radius:0;box-shadow:none}
+</style></head><body>
+<script>if(window!==window.top)document.body.classList.add("embutida")</script>
+<nav class="barra"><a href="index.html">Todas as telas</a><span>5 · Camada 4: Uso real</span><span class="setas"><a href="Ditado.html" aria-label="Tela anterior">←</a><a href="Termometro.html" aria-label="Próxima tela">→</a></span></nav>
+<div id="app"></div>
+<template id="tpl">
+
+<div style="width:390px;height:844px;box-sizing:border-box;padding:24px;display:flex;flex-direction:column;gap:18px;background:#FFFFFF">
+  <div style="display:flex;align-items:center;gap:12px">
+    <a href="Ditado.html" aria-label="Voltar" style="width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:9999px;border:1px solid #E5E5E5;text-decoration:none">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>
+    </a>
+    <div style="flex:1;display:flex;flex-direction:column;gap:6px">
+      <div style="font-size:12px;font-weight:500;letter-spacing:0.12em;color:#5E5E5E">CAMADA 4 DE 4 · USAR</div>
+      <div style="height:4px;background:#E5E5E5;border-radius:9999px"><div style="width:100%;height:4px;background:#0D0D0D;border-radius:9999px"></div></div>
+    </div>
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:8px">
+    <h1 style="margin:0;font-size:28px;line-height:1.12;font-weight:900;letter-spacing:-0.03em"><span class="hl">Gire</span> a frase</h1>
+    <p style="margin:0;font-size:15px;line-height:1.55;color:#5E5E5E">Fale a mesma frase no presente, no passado e no futuro. Só uma palavrinha muda.</p>
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:10px">
+    <sc-for list="{{rows}}" as="r" hint-placeholder-count="3">
+      <div style="border:1px solid #E5E5E5;border-radius:16px;padding:12px 12px 12px 16px;display:flex;align-items:center;gap:12px">
+        <div style="flex:1;display:flex;flex-direction:column;gap:4px">
+          <div style="font-size:12px;font-weight:500;letter-spacing:0.12em;color:#5E5E5E">{{r.tense}}</div>
+          <div style="font-size:18px;font-weight:700">{{r.before}}<span class="hl">{{r.key}}</span>{{r.after}}</div>
+        </div>
+        <button type="button" onClick="{{r.say}}" aria-label="{{r.aria}}" style="{{r.btn}}">
+          <sc-if value="{{r.done}}" hint-placeholder-val="{{ false }}">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>
+          </sc-if>
+          <sc-if value="{{r.todo}}" hint-placeholder-val="{{ true }}">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v3"></path></svg>
+          </sc-if>
+        </button>
+      </div>
+    </sc-for>
+  </div>
+
+  <div role="status" style="font-size:14px;line-height:1.5;color:#5E5E5E">{{status}}</div>
+
+  <div style="background:#F5F5F5;border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:4px">
+    <div style="font-size:12px;font-weight:500;letter-spacing:0.12em;color:#5E5E5E">DESAFIO EXTRA</div>
+    <div style="font-size:14px;line-height:1.5"><strong>Narre o que você está fazendo agora</strong>, em uma frase. Ex.: <em>I'm drinking coffee.</em></div>
+  </div>
+
+  <a href="Termometro.html" style="margin-top:auto;display:flex;align-items:center;justify-content:center;gap:8px;height:52px;border-radius:9999px;background:#0D0D0D;color:#FFFFFF;text-decoration:none;font-size:16px;font-weight:700">Terminar a missão
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+  </a>
+</div>
+</template>
+<script src="js/dclogic.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { done: {} }; }
+  renderVals() {
+    const d = this.state.done;
+    const data = [
+      ['pres', 'PRESENTE', 'I ', 'work', ' on Monday.'],
+      ['past', 'PASSADO', 'I ', 'worked', ' on Monday.'],
+      ['fut', 'FUTURO', "I'm ", 'going to work', ' on Monday.']
+    ];
+    const rows = data.map(([id, tense, before, key, after]) => {
+      const done = !!d[id];
+      return {
+        tense, before, key, after, done, todo: !done,
+        aria: done ? 'Frase gravada: ' + tense.toLowerCase() : 'Gravar a frase no ' + tense.toLowerCase(),
+        btn: 'width:48px;height:48px;flex:none;border-radius:9999px;border:none;display:flex;align-items:center;justify-content:center;background:' + (done ? '#DFFF00' : '#0D0D0D') + ';color:' + (done ? '#0D0D0D' : '#FFFFFF'),
+        say: () => this.setState({ done: Object.assign({}, d, { [id]: !done }) })
+      };
+    });
+    const n = Object.keys(d).filter((k) => d[k]).length;
+    const status = n === 3 ? 'Os três tempos gravados. O -ed de "worked" quase some na fala: a Sky vai cobrar no próximo ditado.' : n + ' de 3 gravadas. Toque no microfone e fale a frase.';
+    return { rows, status };
+  }
+}
+
+const comp=new Component({});</script>
+<script src="js/telas.js"></script>
+</body></html>

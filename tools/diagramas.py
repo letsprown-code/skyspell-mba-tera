@@ -27,7 +27,7 @@ class S:
     def __init__(s,w,h,label,bg=CARD):
         s.w,s.h,s.label=w,h,label; s.halo=bg; s.o=[f'<rect width="{w}" height="{h}" fill="{bg}"/>']
     def box(s,x,y,w,h,title,tag,lines,color,person=False,txt='#fff',dashed=False):
-        cx=x+w/2
+        cx=x+w/2; n0=len(s.o)  # o grupo .el deixa a página interativa destacar a caixa
         if person: s.o.append(f'<circle cx="{cx}" cy="{y-2}" r="16" fill="{color}"/>')
         if dashed:
             # hipótese: mesma cor, mais clara, com borda tracejada e texto escuro
@@ -48,13 +48,15 @@ class S:
         s.o.append(f'<text x="{cx}" y="{ty+16}" text-anchor="middle" fill="{txt}" font-size="11" opacity=".85">[{e(tag)}]</text>')
         for i,l in enumerate(lines):
             s.o.append(f'<text x="{cx}" y="{ty+36+i*15}" text-anchor="middle" fill="{txt}" font-size="11.5">{e(l)}</text>')
+        s.o[n0:]=['<g class="el">'+''.join(s.o[n0:])+'</g>']
     def arrow(s,pts,label=None,lx=None,ly=None,anchor='middle',dash=False,label2=None):
-        p=' '.join(f'{a},{b}' for a,b in pts)
+        n0=len(s.o); p=' '.join(f'{a},{b}' for a,b in pts)
         da=' stroke-dasharray="6 4"' if dash else ''
         s.o.append(f'<polyline points="{p}" fill="none" stroke="{LINE}" stroke-width="1.5"{da} marker-end="url(#ah)"/>')
         if label:
             s.lbl(lx,ly,label,anchor)
             if label2: s.lbl(lx,ly+14,label2,anchor)
+        s.o[n0:]=['<g class="el">'+''.join(s.o[n0:])+'</g>']
     def lbl(s,x,y,t,anchor='middle'):
         s.o.append(f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-size="11.5" fill="{s.halo}" stroke="{s.halo}" stroke-width="5" stroke-linejoin="round">{e(t)}</text>')
         s.o.append(f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-size="11.5" fill="{FG}">{e(t)}</text>')
@@ -124,6 +126,7 @@ lanes=[(0,240,'Aluno',LANE0),(240,340,'Time SkySpell',LANE1),(580,230,'WhatsApp 
 for x,w,n,c in lanes:
     d.raw(f'<rect x="{x}" y="0" width="{w}" height="{H}" fill="{c}"/><text x="{x+w/2}" y="26" text-anchor="middle" fill="{FG}" font-size="14" font-weight="700">{e(n)}</text><line x1="{x}" y1="40" x2="{x+w}" y2="40" stroke="{FG}" opacity=".35"/>')
 def step(x,y,w,t,sub,color=CONT,txt='#fff'):
+    n0=len(d.o)
     if color in ('#FFFFFF','#F5F5F5','#DFFF00'): txt='#0D0D0D'
     bd='#8A8A8A' if color=='#FFFFFF' else ('#D6D6D6' if color=='#F5F5F5' else color)
     d.raw(f'<rect x="{x}" y="{y}" width="{w}" height="58" rx="12" fill="{color}" stroke="{bd}" stroke-width="1.5"/>')
@@ -131,10 +134,11 @@ def step(x,y,w,t,sub,color=CONT,txt='#fff'):
         d.raw(f'<text x="{x+w/2}" y="{y+25}" text-anchor="middle" fill="{txt}" font-size="13" font-weight="700">{e(t)}</text><text x="{x+w/2}" y="{y+42}" text-anchor="middle" fill="{txt}" font-size="11">{e(sub)}</text>')
     else:
         d.raw(f'<text x="{x+w/2}" y="{y+34}" text-anchor="middle" fill="{txt}" font-size="13" font-weight="700">{e(t)}</text>')
+    d.o[n0:]=['<g class="el">'+''.join(d.o[n0:])+'</g>']
 def pill(cx,y,w,t):
-    d.raw(f'<rect x="{cx-w/2}" y="{y}" width="{w}" height="40" rx="20" fill="{CARD}" stroke="{LINE}" stroke-width="1.6"/><text x="{cx}" y="{y+25}" text-anchor="middle" fill="{FG}" font-size="13" font-weight="700">{e(t)}</text>')
+    d.raw('<g class="el">'+f'<rect x="{cx-w/2}" y="{y}" width="{w}" height="40" rx="20" fill="{CARD}" stroke="{LINE}" stroke-width="1.6"/><text x="{cx}" y="{y+25}" text-anchor="middle" fill="{FG}" font-size="13" font-weight="700">{e(t)}</text>'+'</g>')
 def dia(cx,cy,t,hw=92):
-    d.raw(f'<polygon points="{cx},{cy-32} {cx+hw},{cy} {cx},{cy+32} {cx-hw},{cy}" fill="{CARD}" stroke="{LINE}" stroke-width="1.6"/><text x="{cx}" y="{cy+4}" text-anchor="middle" fill="{FG}" font-size="12.5" font-weight="700">{e(t)}</text>')
+    d.raw('<g class="el">'+f'<polygon points="{cx},{cy-32} {cx+hw},{cy} {cx},{cy+32} {cx-hw},{cy}" fill="{CARD}" stroke="{LINE}" stroke-width="1.6"/><text x="{cx}" y="{cy+4}" text-anchor="middle" fill="{FG}" font-size="12.5" font-weight="700">{e(t)}</text>'+'</g>')
 A=120; T=410  # centro das raias Aluno e Time SkySpell
 # início
 pill(A,62,190,'Topa testar o método')

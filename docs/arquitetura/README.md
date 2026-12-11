@@ -4,6 +4,8 @@
 
 **Nesta página:** [Por que começa pelo MVP](#por-que-a-arquitetura-começa-pelo-mvp-e-não-pelo-app) · [Etapas × C4](#como-as-etapas-do-projeto-cruzam-com-o-c4) · [Como ler](#como-ler-os-diagramas) · [1 · Contexto](#nível-1--contexto-do-mvp) · [2 · Containers](#nível-2--containers-do-mvp) · [Fluxo dinâmico](#fluxo-dinâmico--do-convite-à-decisão-da-semana-5) · [App (hipótese)](#nível-1--contexto-do-app-hipótese) · [Próximos passos](#próximos-passos)
 
+> **Versão interativa:** [`interativo.html`](interativo.html) mostra os mesmos diagramas com menu, destaque ao passar o mouse e zoom. Para abrir, veja [como abrir as páginas interativas](../../design/prototipo/README.md#como-abrir).
+
 A arquitetura está desenhada no [modelo C4](https://c4model.com/), de Simon Brown. Ele mostra um sistema em níveis de zoom, como um mapa: primeiro o país (quem usa e com quem o sistema conversa), depois as cidades (as partes do sistema), depois as ruas (o miolo de cada parte).
 
 ## Por que a arquitetura começa pelo MVP, e não pelo app
@@ -117,4 +119,4 @@ Os diagramas são gerados por um script, [`tools/diagramas.py`](../../tools/diag
 python3 tools/diagramas.py
 ```
 
-Os SVG saem em `docs/arquitetura/img/`. As cores ficam num bloco só, no início do script. Decisões em [ADR-0004](../decisoes/ADR-0004-diagramas-c4-em-svg.md) (SVG gerado por script) e [ADR-0005](../decisoes/ADR-0005-cores-da-identidade-do-app.md) (cores do app).
+Os SVG saem em `docs/arquitetura/img/`, e a página [`interativo.html`](interativo.html) os carrega dessa pasta. As cores ficam num bloco só, no início do script. Decisões em [ADR-0004](../decisoes/ADR-0004-diagramas-c4-em-svg.md) (SVG gerado por script) e [ADR-0005](../decisoes/ADR-0005-cores-da-identidade-do-app.md) (cores do app).
