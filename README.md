@@ -23,11 +23,11 @@ Hipóteses de diferencial, ainda **a validar** com usuários reais:
 ## Grupo
 
 - Letícia Santana
-- Alonso
-- Gisele
-- Guilherme J
-- Marcel
-- Isabela Neves
+- Alonso Dias
+- Giselle Fernandes
+- Guilherme Jesuino
+- Marcel Felisbino
+- Isabela Pompei Neves
 
 ## Como o projeto vai andar
 
