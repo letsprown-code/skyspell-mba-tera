@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SkySpell · 8 · GPS do ciclo</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:"Inter",system-ui,sans-serif;color:#0D0D0D;background:#FFFFFF}
+a{color:#0D0D0D}a:hover{color:#5E5E5E}
+.hl{background:linear-gradient(transparent 14%,#DFFF00 14%,#DFFF00 90%,transparent 90%);padding:0 4px;border-radius:3px}
+button{font-family:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid #0D0D0D;outline-offset:3px}
+@keyframes boia{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes sombra{0%,100%{transform:scaleX(1);opacity:1}50%{transform:scaleX(0.8);opacity:0.6}}
+.boia{animation:boia 3.2s ease-in-out infinite}.sombra{transform-origin:200px 288px;animation:sombra 3.2s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.boia,.sombra{animation:none}}
+</style>
+
+<style>
+html{background:#F5F5F5}body{background:#F5F5F5!important}
+.barra{max-width:390px;margin:16px auto 8px;display:flex;align-items:center;justify-content:space-between;gap:8px;font:600 13px Inter,system-ui,sans-serif;color:#5E5E5E}
+.barra a{color:#0D0D0D;text-decoration:none;border:1px solid #C7C7C7;border-radius:999px;padding:6px 12px;background:#fff}.barra .setas{display:flex;gap:6px}
+#app{width:390px;max-width:100%;margin:0 auto 24px;box-shadow:0 1px 3px rgba(0,0,0,.08),0 8px 24px rgba(0,0,0,.06);border-radius:28px;overflow:hidden;background:#fff}
+.embutida .barra{display:none}.embutida #app{margin:0;border-radius:0;box-shadow:none}
+</style></head><body>
+<script>if(window!==window.top)document.body.classList.add("embutida")</script>
+<nav class="barra"><a href="index.html">Todas as telas</a><span>8 · GPS do ciclo</span><span class="setas"><a href="Radar.html" aria-label="Tela anterior">←</a><a href="Entrar.html" aria-label="Próxima tela">→</a></span></nav>
+<div id="app"></div>
+<template id="tpl">
+
+<div style="width:390px;height:844px;box-sizing:border-box;padding:24px;display:flex;flex-direction:column;gap:16px;background:#FFFFFF">
+  <div style="display:flex;align-items:center;gap:12px">
+    <a href="Radar.html" aria-label="Voltar" style="width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:9999px;border:1px solid #E5E5E5;text-decoration:none">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>
+    </a>
+    <h1 style="margin:0;font-size:26px;font-weight:900;letter-spacing:-0.03em">Seu <span class="hl">caminho</span></h1>
+  </div>
+
+  <div style="background:#0D0D0D;color:#FFFFFF;border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:10px">
+    <div style="font-size:12px;letter-spacing:0.12em;color:#9A9A9A">VOCÊ ESTÁ NO</div>
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:8px"><div style="font-size:30px;font-weight:900;letter-spacing:-0.03em">Ciclo 1 · <span style="color:#DFFF00">A1</span></div><svg role="img" aria-label="Sky contente com o seu caminho" viewBox="0 0 400 300" width="96" height="72" style="flex:none"><g class="boia"><path d="M186 74 l-6 -24" stroke="#0D0D0D" stroke-width="5" stroke-linecap="round"></path><circle cx="179" cy="44" r="7" fill="#DFFF00" stroke="#0D0D0D" stroke-width="4"></circle><path d="M114 164 q-24 6 -30 -14 M288 164 q24 6 30 -14" fill="none" stroke="#0D0D0D" stroke-width="5" stroke-linecap="round"></path><path d="M110 190 A40 40 0 0 1 120 112 A56 56 0 0 1 222 86 A46 46 0 0 1 296 118 A38 38 0 0 1 292 190 Q200 202 110 190 Z" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="5" stroke-linejoin="round"></path><rect x="150" y="120" width="100" height="50" rx="22" fill="#0D0D0D"></rect><path d="M170 150 q9 -14 18 0 M212 150 q9 -14 18 0" fill="none" stroke="#DFFF00" stroke-width="5" stroke-linecap="round"></path><path d="M318 54 l5 11 l12 1 l-9 8 l3 12 l-11 -6 l-11 6 l3 -12 l-9 -8 l12 -1Z" fill="#DFFF00" stroke="#0D0D0D" stroke-width="4" stroke-linejoin="round"></path></g></svg></div>
+    <div style="font-size:14px;line-height:1.5;color:#F2F2F2">Você sobe de ciclo quando provar que aprendeu. As horas são só uma previsão.</div>
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:8px">
+    <div style="font-size:12px;font-weight:500;letter-spacing:0.12em;color:#5E5E5E">PARA PASSAR PARA O A2</div>
+    <sc-for list="{{criteria}}" as="c" hint-placeholder-count="5">
+      <div style="display:flex;align-items:center;gap:12px;border:1px solid #E5E5E5;border-radius:14px;padding:10px 12px">
+        <div style="{{c.dot}}" aria-hidden="true"></div>
+        <div style="flex:1;font-size:14px;line-height:1.35">{{c.label}}</div>
+        <div style="font-size:13px;font-weight:700">{{c.value}}</div>
+      </div>
+    </sc-for>
+  </div>
+
+  <div style="background:#F5F5F5;border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:4px">
+    <div style="font-size:12px;font-weight:500;letter-spacing:0.12em;color:#5E5E5E">PREVISÃO</div>
+    <div style="font-size:14px;line-height:1.5"><strong>Calculando o seu ritmo.</strong> Depois de 7 dias, o GPS compara o seu tempo real com a referência de 90 a 100 horas guiadas do A1 e mostra a sua data.</div>
+  </div>
+
+  <div style="display:flex;gap:6px" aria-label="Os 5 ciclos">
+    <div style="flex:1;height:36px;border-radius:9999px;background:#DFFF00;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800">A1</div>
+    <div style="flex:1;height:36px;border-radius:9999px;border:1px solid #C7C7C7;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:#5E5E5E">A2</div>
+    <div style="flex:1;height:36px;border-radius:9999px;border:1px solid #C7C7C7;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:#5E5E5E">B1</div>
+    <div style="flex:1;height:36px;border-radius:9999px;border:1px solid #C7C7C7;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:#5E5E5E">B2</div>
+    <div style="flex:1;height:36px;border-radius:9999px;border:1px solid #C7C7C7;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:#5E5E5E">C1</div>
+  </div>
+
+  <a href="Main.html" style="margin-top:auto;display:flex;align-items:center;justify-content:center;gap:8px;height:52px;border-radius:9999px;background:#0D0D0D;color:#FFFFFF;text-decoration:none;font-size:16px;font-weight:700">Até amanhã
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+  </a>
+</div>
+</template>
+<script src="js/dclogic.js"></script>
+<script>
+class Component extends DCLogic {
+  renderVals() {
+    const dot = (s) => 'width:12px;height:12px;flex:none;border-radius:9999px;' + (s === 'ok' ? 'background:#0D0D0D' : s === 'meio' ? 'background:#DFFF00;box-shadow:0 0 0 1.5px #0D0D0D' : 'background:#FFFFFF;box-shadow:0 0 0 1.5px #C7C7C7');
+    const criteria = [
+      ['meio', 'Radar com 80% dos sons firmes', '1 de 5'],
+      ['meio', 'Ditado entre 80% e 85%', '71%'],
+      ['pend', 'Revisões em D+7 e D+30', 'pendente'],
+      ['pend', 'Entender áudios sem a versão lenta', 'pendente'],
+      ['pend', 'Prova de passagem e Dossiê', 'no fim']
+    ].map(([s, label, value]) => ({ dot: dot(s), label, value }));
+    return { criteria };
+  }
+}
+
+const comp=new Component({});</script>
+<script src="js/telas.js"></script>
+</body></html>
