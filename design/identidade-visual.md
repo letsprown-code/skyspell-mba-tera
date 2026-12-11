@@ -23,7 +23,7 @@ As cores, a fonte e a marca do SkySpell vêm do **Let's Code Design System v1.0*
 - **Verde-limão nunca é cor de texto sobre fundo claro.** Sobre branco, o contraste é de 1,1:1 e ninguém lê. Ele entra como fundo, com texto preto por cima (17,1:1).
 - **Texto branco só sobre o cinza-escuro `#5E5E5E`** (6,5:1), bem acima do contraste mínimo de 4,5:1 que a WCAG pede para texto normal.
 - **Cinza no lugar do preto** nas caixas e linhas. O preto fica para o texto.
-- Cada diagrama traz a **legenda** das cores dentro dele.
+- Cada diagrama C4 traz a **legenda** das cores dentro dele. No fluxo dinâmico, o nome de cada raia faz esse papel.
 
 ## Fonte
 

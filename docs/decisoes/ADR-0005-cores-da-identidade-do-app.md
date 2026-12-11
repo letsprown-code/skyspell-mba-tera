@@ -17,7 +17,7 @@ O próprio modelo C4 não exige cores. A notação é livre, desde que seja coer
 1. Diagramas C4, fluxo dinâmico e ilustrações usam a paleta da [identidade visual](../../design/identidade-visual.md).
 2. **Cinza no lugar do preto** nas caixas e linhas. O preto `#0D0D0D` fica só para o texto.
 3. **Verde-limão `#DFFF00` só como destaque:** o sistema em foco e o "você está aqui".
-4. **Legenda dentro de cada diagrama**, não só na página.
+4. **Legenda dentro de cada diagrama C4**, não só na página. No fluxo dinâmico, o nome de cada raia cumpre esse papel.
 5. **Texto centralizado** na altura de cada caixa.
 6. As cores ficam num bloco só, no início de [`tools/diagramas.py`](../../tools/diagramas.py). Trocar a paleta é mudar esse bloco e rodar o script.
 
