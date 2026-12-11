@@ -35,7 +35,7 @@ A ordem vem do que o MBA da Tera ensina: descobrir antes de construir. Por isso 
 | ↳ [Arquitetura (C4)](docs/arquitetura/README.md) | Por que a arquitetura começa pelo MVP, contexto, containers, fluxo dinâmico em raias e o app (hipótese) |
 | ↳ [Decisões e ADRs](docs/decisoes/README.md) | O que foi decidido, quando e por quê |
 | [discovery/](discovery/README.md) | O que está em discussão: Matriz CSD, roteiro de entrevista e pendências |
-| [design/](design/README.md) | Identidade visual (cores, fonte, a Sky), links do Figma e protótipos aprovados |
+| [design/](design/README.md) | Identidade visual (cores, fonte, a Sky), [protótipo navegável](design/prototipo/README.md) e links do Figma |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Como trabalhamos: pastas, Git, PRs e o que nunca entra aqui |
 
 ## Grupo
