@@ -1,143 +1,118 @@
-# Arquitetura · Modelo C4
+# Arquitetura do SkySpell · Modelo C4
 
 [← Documentação](../README.md)
 
-Usamos o [modelo C4](https://c4model.com/), de Simon Brown, para desenhar a arquitetura em níveis de zoom:
+**Nesta página:** [Por que começa pelo MVP](#por-que-a-arquitetura-começa-pelo-mvp-e-não-pelo-app) · [Etapas × C4](#como-as-etapas-do-projeto-cruzam-com-o-c4) · [Como ler](#como-ler-os-diagramas) · [1 · Contexto](#nível-1--contexto-do-mvp) · [2 · Containers](#nível-2--containers-do-mvp) · [Fluxo dinâmico](#fluxo-dinâmico--do-convite-à-decisão-da-semana-5) · [App (hipótese)](#nível-1--contexto-do-app-hipótese) · [Próximos passos](#próximos-passos)
 
-| Nível | O que mostra | Situação |
+A arquitetura está desenhada no [modelo C4](https://c4model.com/), de Simon Brown. Ele mostra um sistema em níveis de zoom, como um mapa: primeiro o país (quem usa e com quem o sistema conversa), depois as cidades (as partes do sistema), depois as ruas (o miolo de cada parte).
+
+## Por que a arquitetura começa pelo MVP, e não pelo app
+
+O SkySpell segue a ordem que o MBA da Tera ensina: **descobrir antes de construir**. Em produto, isso quer dizer validar o problema e a solução com pessoas reais antes de escrever software.
+
+| O que a Tera ensina | Como isso aparece no SkySpell |
+|---|---|
+| **Product Discovery** (MBA, Módulo 02): entender o problema com pessoas reais antes de decidir a solução | O projeto começa com entrevistas ([roteiro](../../discovery/roteiro-de-entrevista.md)) e uma [Matriz CSD](../../discovery/matriz-csd.md) com as suposições a provar |
+| **MVP** (Digital Product Leadership, Módulo 03): o menor teste que gera aprendizado | Um **MVP Mágico de Oz**: a pessoa vive a experiência do SkySpell pelo WhatsApp, e o time faz à mão o que o app faria ([ADR-0001](../decisoes/ADR-0001-mvp-magico-de-oz-antes-do-app.md)) |
+| **OKR e métricas** (MBA, Módulo 01): decidir com dados, não com opinião | Na **semana 5 do MVP**, os KRs dizem se o método funciona: **seguir, ajustar ou parar** ([Ato III](../03-roadmap-e-crescimento.md#okr-da-etapa)) |
+| **Pirâmide de Product-Market Fit** ([Dan Olsen](https://www.mindtheproduct.com/the-playbook-for-achieving-product-market-fit/)) e **Customer Development** ([Steve Blank](https://www.cs.princeton.edu/courses/archive/spring19/cos448/four_steps_chapter_2.pdf)) | Cliente e necessidade primeiro; funcionalidades e experiência depois |
+
+Por isso a arquitetura desenhada **em detalhe** é a do MVP, que é o sistema que existe agora. O app só ganha os níveis 2 e 3 depois da decisão da semana 5. Se o MVP mostrar que o método precisa mudar, um app desenhado antes viraria retrabalho.
+
+> **A semana 5** é a última fase do MVP Mágico de Oz: semana 0 (preparação e entrevistas), semanas 1 a 4 (3 sessões por semana) e semana 5 (medir e decidir).
+
+## Como as etapas do projeto cruzam com o C4
+
+![Quadro que cruza as etapas do projeto com os níveis do C4: o MVP tem contexto, containers e fluxo desenhados; a decisão da semana 5 é o portão; o app tem só o contexto como hipótese, e os níveis 2 e 3 vêm depois](img/cruzamento-etapas-c4.svg)
+
+| Nível do C4 | MVP Mágico de Oz (agora) | App PWA (depois) |
 |---|---|---|
-| 1 · Contexto | O sistema, quem usa e com quais sistemas externos ele conversa | ✅ MVP Mágico de Oz · 🟡 App (hipótese) |
-| 2 · Containers | As partes que guardam dados ou executam algo dentro do sistema | ✅ MVP Mágico de Oz · ⏸️ App (depois da semana 5 do MVP) |
-| 3 · Componentes | O miolo de cada container | ⏸️ Depois do MVP |
+| 1 · Contexto | ✅ [Desenhado](#nível-1--contexto-do-mvp) | 🟡 [Hipótese](#nível-1--contexto-do-app-hipótese) |
+| 2 · Containers | ✅ [Desenhado](#nível-2--containers-do-mvp) | ⏸️ Depois da semana 5 |
+| 3 · Componentes | — Não se aplica: o MVP não tem software próprio | ⏸️ Depois do nível 2 do app |
+| Fluxo dinâmico | ✅ [Desenhado](#fluxo-dinâmico--do-convite-à-decisão-da-semana-5) | ⏸️ Depois da semana 5 |
 
-Os diagramas são escritos em [Mermaid](https://mermaid.js.org/), que o GitHub mostra direto na página. Usamos `flowchart` com as cores e a legenda do C4, porque o tipo `C4Context` do Mermaid ainda é experimental. Decisão em [ADR-0003](../decisoes/ADR-0003-c4-em-mermaid.md).
+## Como ler os diagramas
 
-## Por que o MVP vem primeiro
+| Cor | Tipo | O que é |
+|---|---|---|
+| Azul-escuro, com "cabeça" | **[Pessoa]** | Quem usa ou opera o sistema |
+| Azul | **[Sistema]** | O SkySpell, o sistema em foco |
+| Azul-médio | **[Container]** | Uma parte do SkySpell que guarda dados ou faz algo (aqui: documentos, arquivos e uma planilha) |
+| Azul-claro | Registro | No fluxo dinâmico, o que entra na planilha |
+| Cinza | **[Sistema externo]** | Algo de fora que o SkySpell usa, como o WhatsApp |
+| Contorno tracejado | **Hipótese** | Ainda não decidido |
+| Moldura tracejada | Fronteira | O que está dentro dela é do SkySpell |
 
-O SkySpell segue a ordem do curso: **problema antes da solução, validar antes de construir**. Antes de qualquer software, vem um MVP Mágico de Oz: o aluno vive a experiência do SkySpell, mas o trabalho por trás é feito à mão ([ADR-0001](../decisoes/ADR-0001-mvp-magico-de-oz-antes-do-app.md)). Por isso o sistema que existe hoje, e que desenhamos em detalhe, é o do MVP.
-
-A arquitetura do app só é desenhada depois da decisão da semana 5 do MVP (seguir, ajustar ou parar). Até lá, o app aparece só no nível 1, como hipótese.
-
-## Legenda
-
-```mermaid
-flowchart LR
-  P["👤 Pessoa"]:::person
-  S["Sistema em foco"]:::system
-  C["Container"]:::container
-  E["Sistema externo"]:::external
-  H["Hipótese (ainda não decidido)"]:::hypothesis
-  classDef person fill:#08427b,stroke:#052e56,color:#fff
-  classDef system fill:#1168bd,stroke:#0b4884,color:#fff
-  classDef container fill:#438dd5,stroke:#2e6295,color:#fff
-  classDef external fill:#999999,stroke:#6b6b6b,color:#fff
-  classDef hypothesis fill:#ffffff,stroke:#1168bd,color:#1168bd,stroke-dasharray:5 5
-```
+As setas mostram quem faz o quê com quem, e o texto de cada seta diz a ação. **[validar]** marca o que ainda precisa de confirmação.
 
 ---
 
-## Nível 1 · Contexto do MVP Mágico de Oz
+## Nível 1 · Contexto do MVP
 
-Quem participa e com o que o MVP conversa. Não há app: o canal é o WhatsApp e a operação é manual.
+**Pergunta que responde:** quem participa do MVP e com o que ele conversa?
 
-```mermaid
-flowchart TB
-  aluno["👤 Aluno<br/><small>Adulto brasileiro que quer entender o que ouve<br/>e escrever em inglês sem travar</small>"]:::person
-  time["👤 Time SkySpell<br/><small>Prepara as sessões, corrige cada ditado,<br/>classifica os erros e mede os KRs</small>"]:::person
+![Diagrama de contexto do MVP Mágico de Oz: o aluno faz as sessões pelo WhatsApp, o time SkySpell opera o MVP, e a Azure AI Speech gera os áudios](img/n1-contexto-mvp.svg)
 
-  mvp["SkySpell · MVP Mágico de Oz<br/><small>4 semanas, 3 sessões por semana de 7 a 10 min:<br/>check-in de memória, ditado, correção com o porquê<br/>do erro e Termômetro</small>"]:::system
+- O **aluno** só fala com o WhatsApp. Ele não instala nada.
+- O **time SkySpell** prepara as sessões, corrige cada ditado e mede os resultados.
+- A **Azure AI Speech** gera os áudios das frases, em velocidade normal e devagar. Essa escolha foi a preferência registrada em 04/12/2026 e ainda é **[validar]**.
 
-  whats["WhatsApp<br/><small>Canal das sessões: áudios, respostas<br/>escritas e fotos do ditado</small>"]:::external
-  tts["Azure AI Speech<br/><small>Audio Content Creation: gera os áudios<br/>das frases em velocidade normal e devagar</small>"]:::external
+## Nível 2 · Containers do MVP
 
-  aluno -- "Faz as sessões e responde ao Termômetro" --> whats
-  whats -- "Entrega áudios e correções" --> aluno
-  time -- "Opera as sessões e registra os resultados" --> mvp
-  mvp -- "Envia áudios, correções e a próxima tarefa" --> whats
-  time -- "Gera os áudios das frases autorais" --> tts
-  tts -- "Arquivos de áudio" --> mvp
+**Pergunta que responde:** de que partes o MVP é feito e como elas se ligam?
 
-  classDef person fill:#08427b,stroke:#052e56,color:#fff
-  classDef system fill:#1168bd,stroke:#0b4884,color:#fff
-  classDef external fill:#999999,stroke:#6b6b6b,color:#fff
-```
+![Diagrama de containers do MVP: roteiro das sessões, biblioteca de áudios, planilha do MVP e regras de diagnóstico, ligados ao aluno, ao time, ao WhatsApp e à Azure AI Speech](img/n2-containers-mvp.svg)
 
-> **[validar]** O fornecedor de áudio (Azure AI Speech) foi a preferência registrada em 04/12/2026, mas a decisão ainda não foi aprovada. Se mudar, só esta caixa muda.
-
-## Nível 2 · Containers do MVP Mágico de Oz
-
-As partes do MVP. Nenhuma é software próprio: são documentos, arquivos e uma planilha. Os números mostram a ordem do fluxo.
-
-```mermaid
-flowchart LR
-  aluno["👤 Aluno"]:::person
-  whats["WhatsApp<br/><small>Canal das sessões</small>"]:::external
-  time["👤 Time SkySpell"]:::person
-  tts["Azure AI Speech<br/><small>Audio Content Creation</small>"]:::external
-
-  subgraph mvp ["SkySpell · MVP Mágico de Oz"]
-    roteiro["Roteiro das sessões<br/><small>Documento · frases autorais das 4 semanas<br/>e a ordem de cada sessão</small>"]:::container
-    audios["Biblioteca de áudios<br/><small>Arquivos · cada frase em velocidade<br/>normal e devagar</small>"]:::container
-    regras["Regras de diagnóstico e Termômetro<br/><small>Documento · 3 tipos de erro: Ouvido,<br/>Português e Juntou</small>"]:::container
-    planilha["Planilha do MVP<br/><small>Uma linha por palavra ditada: erro, Termômetro,<br/>revisões D+1 a D+30 e os KRs</small>"]:::container
-  end
-
-  aluno <-- "1 · Ouve, escreve o ditado<br/>e responde ao Termômetro" --> whats
-  whats <-- "2 · Áudios, correções<br/>e respostas" --> time
-  time -- "3 · Escreve as frases" --> roteiro
-  roteiro -- "4 · Texto das frases" --> tts
-  tts -- "5 · Exporta os MP3" --> audios
-  time -- "6 · Classifica cada erro" --> regras
-  time -- "7 · Registra os resultados" --> planilha
-  planilha -- "8 · Caderno de Erros para<br/>o próximo check-in" --> roteiro
-
-  classDef person fill:#08427b,stroke:#052e56,color:#fff
-  classDef container fill:#438dd5,stroke:#2e6295,color:#fff
-  classDef external fill:#999999,stroke:#6b6b6b,color:#fff
-  style mvp fill:#f4f8fc,stroke:#1168bd,stroke-dasharray:6 4,color:#0b4884
-```
+Nenhum container é software próprio: são documentos, arquivos e uma planilha. É isso que faz o MVP ser barato e rápido.
 
 | Container | O que guarda | Quem escreve | Onde fica | Dados pessoais? |
 |---|---|---|---|---|
-| Roteiro das sessões | Frases autorais e a ordem da sessão | Time | Este repositório (`discovery/`) | Não |
-| Regras de diagnóstico e Termômetro | Tipos de erro e regras de ajuste | Time | Este repositório ([02 · Solução](../02-solucao-e-diferenciais.md)) | Não |
-| Biblioteca de áudios | MP3 das frases | Time, com a Azure | Fora do repositório (arquivos pesados) **[validar onde]** | Não |
-| Planilha do MVP | Respostas e resultados de cada aluno | Time | **Fora deste repositório**, com acesso restrito ao time | **Sim**: nunca entra aqui |
+| Roteiro das sessões | Frases autorais e a ordem de cada sessão | Time | Este repositório (`discovery/`) | Não |
+| Regras de diagnóstico | Os tipos de erro (Ouvido, Português, Juntou, Outro) e as regras do Termômetro | Time | Este repositório ([Ato II](../02-solucao-e-diferenciais.md#como-o-diagnóstico-funciona)) | Não |
+| Biblioteca de áudios | Os MP3 de cada frase | Time, com a Azure | Fora do repositório (arquivos pesados) **[validar onde]** | Não |
+| Planilha do MVP | Respostas e resultados de cada aluno | Time | **Fora deste repositório**, com acesso só do time | **Sim**: nunca entra aqui |
+
+## Fluxo dinâmico · do convite à decisão da semana 5
+
+**Pergunta que responde:** em que ordem as coisas acontecem, e quem faz cada passo?
+
+Cada **raia** (coluna) é um participante: o aluno, o time, os sistemas externos e a planilha. Os **losangos** são decisões, e as setas que sobem mostram quando o processo volta atrás.
+
+![Fluxo dinâmico do MVP em raias: do convite à decisão da semana 5, com o loop das sessões e três decisões](img/fluxo-dinamico-mvp.svg)
+
+| Decisão | O que acontece |
+|---|---|
+| **Termômetro × acerto** | O que a pessoa sente e o que ela acertou mudam a próxima sessão. Achou difícil e errou: explicação nova, em passos menores. Achou fácil e acertou: avança |
+| **Fim da semana 4?** | Se não, volta ao passo 3 para a próxima sessão (3 por semana) |
+| **Diferencial provado?** | **Seguir:** o app PWA entra e ganha os níveis 2 e 3. **Ajustar:** refaz o MVP a partir do passo 3. **Parar:** volta ao Discovery para rever o problema |
 
 ## Nível 1 · Contexto do app (hipótese)
 
-Visão do app **depois** do MVP, só com o que já está registrado nas decisões e na Matriz CSD. Tudo aqui é hipótese até a decisão da semana 5.
+**Pergunta que responde:** se a decisão for seguir, com o que o app vai conversar?
 
-```mermaid
-flowchart TB
-  aluno["👤 Aluno"]:::person
-
-  app["SkySpell · App<br/><small>PWA instalável pelo navegador: ditado com diagnóstico,<br/>Termômetro, Caderno de Erros e evolução real</small>"]:::hypothesis
-
-  speech["Azure AI Speech<br/><small>Áudio das frases e avaliação de pronúncia<br/>por fonema (depois do MVP)</small>"]:::external
-  llm["Modelo de linguagem (LLM)<br/><small>Fornecedor e custo por aluno em aberto (D4)</small>"]:::hypothesis
-  push["Serviço de notificação do navegador<br/><small>Lembretes de revisão D+7 e D+30</small>"]:::external
-
-  aluno -- "Estuda pelo navegador ou pela Tela de Início" --> app
-  app -- "Pede áudio e avaliação de pronúncia" --> speech
-  app -. "Hipótese: explicações e ajuste da próxima tarefa" .-> llm
-  app -- "Agenda lembretes" --> push
-  push -- "Notifica" --> aluno
-
-  classDef person fill:#08427b,stroke:#052e56,color:#fff
-  classDef external fill:#999999,stroke:#6b6b6b,color:#fff
-  classDef hypothesis fill:#ffffff,stroke:#1168bd,color:#1168bd,stroke-dasharray:5 5
-```
+![Diagrama de contexto do app, hipótese: o aluno usa o app SkySpell (PWA), que usa a Azure AI Speech, um modelo de linguagem em aberto e a notificação do navegador](img/n1-contexto-app.svg)
 
 O que já está decidido para o app:
 
-- **PWA antes das lojas** ([ADR-0002](../decisoes/ADR-0002-pwa-antes-das-lojas.md)).
-- **No iPhone, a notificação só funciona com o app adicionado à Tela de Início.** O onboarding precisa ensinar esse passo. Fonte: [WebKit, Web Push no iOS](https://webkit.org/blog/13878/web-push-for-web-apps-on-ios-and-ipados/).
-- **Avaliação de pronúncia por fonema fica para depois do MVP**, com Azure Pronunciation Assessment.
+- **PWA antes das lojas** ([ADR-0002](../decisoes/ADR-0002-pwa-antes-das-lojas.md)): funciona no navegador e pode ser instalado na tela do celular.
+- **No iPhone, a notificação só funciona com o app adicionado à Tela de Início** ([WebKit](https://webkit.org/blog/13878/web-push-for-web-apps-on-ios-and-ipados/)). O onboarding precisa ensinar esse passo, porque os lembretes de D+7 e D+30 dependem dele.
+- **A avaliação de pronúncia por fonema fica para depois do MVP.**
+- **O modelo de linguagem é uma dúvida em aberto** (D4 da [Matriz CSD](../../discovery/matriz-csd.md)): fornecedor e custo por aluno.
 
-## Próximos passos da arquitetura
+## Próximos passos
 
-- [ ] Decidir onde ficam os áudios do MVP e quem tem acesso à planilha.
-- [ ] Depois da semana 5 do MVP: nível 2 do app (front-end PWA, back-end, banco, integrações).
-- [ ] Depois do nível 2: nível 3 dos containers que tiverem lógica própria (o motor de diagnóstico e o Termômetro).
+- [ ] Decidir onde ficam os áudios do MVP e quem tem acesso à planilha ([EA-03 e EA-04](../../discovery/em-aberto.md)).
+- [ ] Depois da semana 5, se a decisão for seguir: nível 2 do app (front-end PWA, back-end, banco e integrações) e o fluxo dinâmico dentro do app.
+- [ ] Depois do nível 2: nível 3 dos containers com lógica própria (o motor de diagnóstico e o Termômetro).
 - [ ] Cada escolha de tecnologia vira um ADR em [`decisoes/`](../decisoes/README.md).
+
+## Como editar os diagramas
+
+Os diagramas são gerados por um script, [`tools/diagramas.py`](../../tools/diagramas.py). Para mudar um deles, edite a seção do diagrama no script e rode:
+
+```bash
+python3 tools/diagramas.py
+```
+
+Os SVG saem em `docs/arquitetura/img/`. Decisão em [ADR-0004](../decisoes/ADR-0004-diagramas-c4-em-svg.md).
