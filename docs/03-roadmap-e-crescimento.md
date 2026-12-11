@@ -19,23 +19,9 @@ Fontes: Dan Olsen, *The Lean Product Playbook* ([Mind the Product](https://www.m
 
 ## Roadmap
 
-```mermaid
-flowchart LR
-  A["1 · Discovery<br/><small>Entrevistas: 4 pessoas,<br/>depois mais 4</small>"]:::now
-  B["2 · MVP Mágico de Oz<br/><small>4 semanas no WhatsApp,<br/>correção à mão</small>"]:::next
-  C{"3 · Decisão da semana 5<br/><small>Seguir, ajustar ou parar</small>"}:::gate
-  D["4 · App PWA<br/><small>Primeira versão,<br/>sem lojas</small>"]:::later
-  E["5 · Lojas de apps<br/><small>Depois do PWA</small>"]:::later
-  A --> B --> C
-  C -- "seguir" --> D --> E
-  C -- "ajustar" --> B
-  C -- "parar" --> F["Rever o problema<br/><small>Volta ao Discovery</small>"]:::gate
-  F -.-> A
-  classDef now fill:#1168bd,stroke:#0b4884,color:#fff
-  classDef next fill:#438dd5,stroke:#2e6295,color:#fff
-  classDef gate fill:#fff4d6,stroke:#b38600,color:#6b5000
-  classDef later fill:#ffffff,stroke:#1168bd,color:#1168bd,stroke-dasharray:5 5
-```
+![O caminho do projeto: Discovery, MVP Mágico de Oz, decisão da semana 5, app PWA e lojas](assets/caminho-do-projeto.svg)
+
+Na decisão da semana 5, **ajustar** volta ao MVP e **parar** volta ao Discovery para rever o problema.
 
 ## MVP Mágico de Oz
 
@@ -53,6 +39,8 @@ Um MVP **manual**: a pessoa vive a experiência do SkySpell, mas o trabalho por 
 | 5 · Conclusão | Semana 5 | OKR medido e decisão: seguir, ajustar ou parar |
 
 Uma sessão:
+
+![Uma sessão: check-in de memória, ditado, correção com o porquê do erro e Termômetro](assets/uma-sessao.svg)
 
 1. **Check-in de memória (1 min):** 3 palavras do Caderno de Erros em áudio; a pessoa escreve.
 2. **Ditado (4 min):** um áudio normal e um devagar, com 2 frases curtas, escritas com o corretor do celular desligado.

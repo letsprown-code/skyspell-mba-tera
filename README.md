@@ -1,5 +1,7 @@
 # SkySpell · Projeto do MBA Tera
 
+![SkySpell: inglês para adultos brasileiros, inspirado na alfabetização](docs/assets/capa.svg)
+
 Projeto em grupo do **MBA em Liderança e Estratégia de Produtos Digitais na Era da IA** da [Tera](https://somostera.com), Turma 9 (2026). Tema: case **Edtech**, com a abordagem de criar um produto novo.
 
 > **Etapa atual:** Discovery. Entrevistas e preparação do MVP Mágico de Oz. O app só vem depois da validação.
@@ -18,7 +20,7 @@ Hipóteses de diferencial, ainda **a validar**:
 2. **O porquê do Termômetro:** a pessoa diz como se saiu e por quê, e o app cruza isso com o que ela acertou de fato.
 3. **Evolução real:** o progresso é medido pelo que a pessoa ainda escreve certo dias depois. Pontos e ofensiva não entram na conta.
 
-> "Os outros apps corrigem o seu inglês. O SkySpell entende o erro de quem pensa em português."
+![O caminho do projeto: Discovery, MVP Mágico de Oz, decisão da semana 5, app PWA e lojas](docs/assets/caminho-do-projeto.svg)
 
 ## Navegação
 
