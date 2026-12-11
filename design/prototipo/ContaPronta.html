@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SkySpell · L3 · Conta pronta e passkey</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:"Inter",system-ui,sans-serif;color:#0D0D0D;background:#FFFFFF}
+a{color:#0D0D0D}a:hover{color:#5E5E5E}
+.hl{background:linear-gradient(transparent 14%,#DFFF00 14%,#DFFF00 90%,transparent 90%);padding:0 4px;border-radius:3px}
+button{font-family:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid #0D0D0D;outline-offset:3px}
+</style>
+
+<style>
+html{background:#F5F5F5}body{background:#F5F5F5!important}
+.barra{max-width:390px;margin:16px auto 8px;display:flex;align-items:center;justify-content:space-between;gap:8px;font:600 13px Inter,system-ui,sans-serif;color:#5E5E5E}
+.barra a{color:#0D0D0D;text-decoration:none;border:1px solid #C7C7C7;border-radius:999px;padding:6px 12px;background:#fff}.barra .setas{display:flex;gap:6px}
+#app{width:390px;max-width:100%;margin:0 auto 24px;box-shadow:0 1px 3px rgba(0,0,0,.08),0 8px 24px rgba(0,0,0,.06);border-radius:28px;overflow:hidden;background:#fff}
+.embutida .barra{display:none}.embutida #app{margin:0;border-radius:0;box-shadow:none}
+</style></head><body>
+<script>if(window!==window.top)document.body.classList.add("embutida")</script>
+<nav class="barra"><a href="index.html">Todas as telas</a><span>L3 · Conta pronta e passkey</span><span class="setas"><a href="Codigo.html" aria-label="Tela anterior">←</a></span></nav>
+<div id="app"></div>
+<template id="tpl">
+
+<div style="width:390px;height:844px;box-sizing:border-box;padding:24px;display:flex;flex-direction:column;gap:20px;background:#FFFFFF">
+  <div style="font-size:22px;font-weight:900;letter-spacing:-0.04em">skyspell<span style="color:#A0B300">_</span></div>
+
+  <div style="display:flex;flex-direction:column;gap:8px">
+    <h1 style="margin:0;font-size:30px;line-height:1.1;font-weight:900;letter-spacing:-0.03em">Pronto, você <span class="hl">entrou</span></h1>
+    <p style="margin:0;font-size:15px;line-height:1.55;color:#5E5E5E">O seu progresso fica salvo e nunca é apagado, mesmo se o app atualizar ou você trocar de celular.</p>
+  </div>
+
+  <sc-if value="{{noKey}}" hint-placeholder-val="{{ true }}">
+    <div style="border:1px solid #E5E5E5;border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:12px">
+      <div style="font-size:17px;font-weight:800">Quer entrar mais rápido na próxima vez?</div>
+      <div style="font-size:14px;line-height:1.5;color:#5E5E5E">Crie uma passkey: na próxima, é só usar a digital ou o rosto. Sem código e sem senha.</div>
+      <button type="button" onClick="{{create}}" style="height:52px;border-radius:9999px;border:none;background:#0D0D0D;color:#FFFFFF;font-size:15px;font-weight:700">Criar passkey</button>
+      <button type="button" onClick="{{skip}}" style="height:44px;border:none;background:transparent;font-size:14px;font-weight:600;color:#0D0D0D">Agora não</button>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{hasKey}}" hint-placeholder-val="{{ false }}">
+    <div role="status" style="background:#F5F5F5;border-radius:20px;padding:18px;display:flex;align-items:center;gap:14px">
+      <div style="width:44px;height:44px;flex:none;border-radius:9999px;background:#DFFF00;display:flex;align-items:center;justify-content:center">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0D0D0D" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>
+      </div>
+      <div style="font-size:14px;line-height:1.5">{{doneText}}</div>
+    </div>
+  </sc-if>
+
+  <div style="display:flex;flex-direction:column;gap:8px">
+    <div style="font-size:12px;font-weight:500;letter-spacing:0.12em;color:#5E5E5E">FORMAS DE ENTRAR NA SUA CONTA</div>
+    <div style="display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:1.4">
+      <div style="display:flex;justify-content:space-between"><span>Passkey</span><strong>{{keyStatus}}</strong></div>
+      <div style="display:flex;justify-content:space-between"><span>Código por e-mail</span><strong>Sempre disponível</strong></div>
+      <div style="display:flex;justify-content:space-between"><span>Google ou Apple</span><strong>Opcional</strong></div>
+    </div>
+    <div style="font-size:12px;line-height:1.5;color:#5E5E5E">Dá para mudar quando quiser em Perfil › Segurança.</div>
+  </div>
+
+  <a href="Escuta.html" style="margin-top:auto;display:flex;align-items:center;justify-content:center;gap:8px;height:52px;border-radius:9999px;background:#0D0D0D;color:#FFFFFF;text-decoration:none;font-size:16px;font-weight:700">Começar o Dia 1
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+  </a>
+</div>
+</template>
+<script src="js/dclogic.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { key: 'ask' }; }
+  renderVals() {
+    const k = this.state.key;
+    return {
+      noKey: k === 'ask',
+      hasKey: k !== 'ask',
+      create: () => this.setState({ key: 'made' }),
+      skip: () => this.setState({ key: 'skipped' }),
+      doneText: k === 'made' ? 'Passkey criada. Na próxima vez, é só confirmar com a digital ou o rosto.' : 'Tudo bem. Você pode criar a passkey depois, em Perfil › Segurança.',
+      keyStatus: k === 'made' ? 'Ativa' : 'Não criada'
+    };
+  }
+}
+
+const comp=new Component({});</script>
+<script src="js/telas.js"></script>
+</body></html>
