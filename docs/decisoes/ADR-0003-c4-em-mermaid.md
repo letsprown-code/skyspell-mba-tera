@@ -2,7 +2,7 @@
 
 [← Decisões](README.md)
 
-- **Situação:** Aceito
+- **Situação:** Aceito, com os itens 3 e 4 substituídos pelo [ADR-0004](ADR-0004-diagramas-c4-em-svg.md) (diagramas em SVG)
 - **Data:** 11/12/2026
 
 ## Contexto

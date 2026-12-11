@@ -22,6 +22,8 @@ Hipóteses de diferencial, ainda **a validar**:
 
 ![O caminho do projeto: Discovery, MVP Mágico de Oz, decisão da semana 5, app PWA e lojas](docs/assets/caminho-do-projeto.svg)
 
+A ordem vem do que o MBA da Tera ensina: descobrir antes de construir. Por isso a [arquitetura (C4)](docs/arquitetura/README.md) desenha primeiro o MVP, que é o sistema que existe hoje, e o app só depois da decisão da semana 5.
+
 ## Navegação
 
 | Onde | O que tem |
@@ -30,7 +32,7 @@ Hipóteses de diferencial, ainda **a validar**:
 | ↳ [Ato I · Contexto e oportunidade](docs/01-contexto-e-oportunidade.md) | Problema, público e concorrentes |
 | ↳ [Ato II · Solução e diferenciais](docs/02-solucao-e-diferenciais.md) | Método, diagnóstico, Termômetro e pilares |
 | ↳ [Ato III · Roadmap e crescimento](docs/03-roadmap-e-crescimento.md) | Ordem do trabalho, MVP, North Star e OKR |
-| ↳ [Arquitetura (C4)](docs/arquitetura/README.md) | Contexto e containers do MVP; contexto do app (hipótese) |
+| ↳ [Arquitetura (C4)](docs/arquitetura/README.md) | Por que a arquitetura começa pelo MVP, contexto, containers, fluxo dinâmico em raias e o app (hipótese) |
 | ↳ [Decisões e ADRs](docs/decisoes/README.md) | O que foi decidido, quando e por quê |
 | [discovery/](discovery/README.md) | O que está em discussão: Matriz CSD, roteiro de entrevista e pendências |
 | [design/](design/README.md) | Links do Figma e protótipos aprovados |

@@ -14,7 +14,7 @@ A documentação segue os três atos do One Pager da Tera:
 
 | Também aqui | O que tem |
 |---|---|
-| [Arquitetura](arquitetura/README.md) | Diagramas C4: níveis 1 e 2 do MVP e nível 1 do app (hipótese) |
+| [Arquitetura](arquitetura/README.md) | Modelo C4: por que começa pelo MVP, como as etapas cruzam com os níveis, contexto, containers, fluxo dinâmico em raias e o app (hipótese) |
 | [Decisões](decisoes/README.md) | Registro de decisões e ADRs |
 | [Glossário](glossario.md) | Os termos do produto |
 

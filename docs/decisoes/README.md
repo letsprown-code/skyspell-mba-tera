@@ -12,7 +12,8 @@ Decisões de arquitetura ou de tecnologia também ganham um **ADR** (Architectur
 |---|---|---|
 | [ADR-0001](ADR-0001-mvp-magico-de-oz-antes-do-app.md) | MVP Mágico de Oz antes do app | Aceito |
 | [ADR-0002](ADR-0002-pwa-antes-das-lojas.md) | PWA antes das lojas | Aceito |
-| [ADR-0003](ADR-0003-c4-em-mermaid.md) | Arquitetura em C4, escrita em Mermaid | Aceito |
+| [ADR-0003](ADR-0003-c4-em-mermaid.md) | Arquitetura em C4, escrita em Mermaid | Aceito; itens 3 e 4 substituídos pelo ADR-0004 |
+| [ADR-0004](ADR-0004-diagramas-c4-em-svg.md) | Diagramas C4 em SVG, gerados por script | Aceito |
 
 ## Registro de decisões
 
@@ -33,3 +34,4 @@ Decisões de arquitetura ou de tecnologia também ganham um **ADR** (Architectur
 | 11/12/2026 | **PWA antes das lojas** | [ADR-0002](ADR-0002-pwa-antes-das-lojas.md) |
 | 11/12/2026 | Este repositório público é a **versão oficial do produto** no projeto do MBA | Uma fonte só, sem versões desatualizadas |
 | 11/12/2026 | Arquitetura em C4, níveis 1 e 2 agora; nível 3 depois do MVP | [ADR-0003](ADR-0003-c4-em-mermaid.md) |
+| 11/12/2026 | Diagramas C4 em SVG com raias no fluxo dinâmico, no lugar do Mermaid. Substitui os itens 3 e 4 do ADR-0003 | [ADR-0004](ADR-0004-diagramas-c4-em-svg.md) |

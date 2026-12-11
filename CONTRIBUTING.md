@@ -28,8 +28,8 @@ O PR usa o modelo em [`.github/pull_request_template.md`](.github/pull_request_t
 
 ## Diagramas
 
-- Arquitetura no [modelo C4](https://c4model.com/), escrita em Mermaid dentro do `.md` ([ADR-0003](docs/decisoes/ADR-0003-c4-em-mermaid.md)).
-- Siga a legenda e as cores de [docs/arquitetura](docs/arquitetura/README.md).
+- Arquitetura no [modelo C4](https://c4model.com/), em SVG gerado por [`tools/diagramas.py`](tools/diagramas.py) ([ADR-0004](docs/decisoes/ADR-0004-diagramas-c4-em-svg.md)). Para mudar um diagrama, edite o script e rode `python3 tools/diagramas.py`.
+- Siga a legenda e as cores de [docs/arquitetura](docs/arquitetura/README.md#como-ler-os-diagramas).
 - Ilustrações que explicam o produto (capa, caminho, fluxos para quem lê) ficam em [`docs/assets/`](docs/assets/), em SVG, com texto alternativo na imagem (`![descrição](arquivo.svg)`). Use a mesma paleta: azul `#1168bd`, azul-escuro `#0b2f55`, azul-claro `#e8f1fb` e amarelo de decisão `#fff4d6`.
 - Antes de abrir o PR, confira se o diagrama aparece na aba "Preview" do GitHub.
 
