@@ -23,6 +23,14 @@ Fontes: Dan Olsen, *The Lean Product Playbook* ([Mind the Product](https://www.m
 
 Na decisão da semana 5, **ajustar** volta ao MVP e **parar** volta ao Discovery para rever o problema.
 
+O mesmo caminho no formato **Now / Next / Later**, que é o que a Tera pede:
+
+| | O que entra | Depende de |
+|---|---|---|
+| **Now** (agora) | Entrevistas do Discovery, MVP Mágico de Oz pelo WhatsApp e a decisão da semana 5 | Nada: é a etapa atual |
+| **Next** (depois, se a decisão for seguir) | App PWA com ditado, diagnóstico do erro, Termômetro e Caderno de Erros; os níveis 2 e 3 da [arquitetura](arquitetura/README.md) | Decisão "seguir" na semana 5 |
+| **Later** (mais adiante) | Lojas de apps, avaliação de pronúncia por fonema e explicações com modelo de linguagem (D4) | App PWA em uso e custo por aluno conhecido |
+
 ## MVP Mágico de Oz
 
 Um MVP **manual**: a pessoa vive a experiência do SkySpell, mas o trabalho por trás é feito pelo time. Não tem app; tem WhatsApp, áudios e uma planilha. Arquitetura em [arquitetura/](arquitetura/README.md).
@@ -77,3 +85,15 @@ Uma sessão:
 ## Crescimento
 
 Preço, canais e aquisição entram **só depois da validação**, como manda a ordem acima. Até lá, ficam registrados como dúvidas na [Matriz CSD](../discovery/matriz-csd.md).
+
+## Métricas financeiras (CAC, LTV, MRR)
+
+A Tera pede projeção financeira no Ato III, trabalhada na Mentoria 05. Os números dependem do preço e dos canais, então hoje ficam só as definições e o que vai alimentar cada uma.
+
+| Métrica | O que mede | O que alimenta |
+|---|---|---|
+| **CAC** (custo de aquisição de cliente) | Quanto se gasta, em média, para conquistar um aluno pagante | Canais de aquisição, depois da validação |
+| **LTV** (valor do cliente no tempo) | Quanto um aluno paga, em média, enquanto fica no SkySpell | Preço (D1) e tempo de permanência; o uso medido no KR3 dá a primeira pista |
+| **MRR** (receita recorrente mensal) | Quanto entra por mês com as assinaturas ativas | Preço (D1) e número de alunos pagantes |
+
+A conta que importa é **LTV maior que CAC**, com folga. Até a semana 5, a única evidência de que há negócio é o **KR4** (quem aceita pagar para continuar). **[validar]**

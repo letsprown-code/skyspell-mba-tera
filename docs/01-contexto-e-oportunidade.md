@@ -2,6 +2,17 @@
 
 [← Documentação](README.md) · Primeiro ato do One Pager da Tera: qual é o problema, para quem e por que agora.
 
+## Resumo executivo
+
+| | |
+|---|---|
+| **Nome** | SkySpell |
+| **Em uma linha** | Inglês para adultos brasileiros, inspirado na alfabetização |
+| **Slogan** | A definir pelo grupo **[validar]** |
+| **Tema** | Case Edtech da Tera, com a abordagem de criar um produto novo |
+| **Etapa** | Discovery: entrevistas e preparação do MVP Mágico de Oz |
+| **Time** | Letícia Santana, Alonso Dias, Giselle Fernandes, Guilherme Jesuino, Marcel Felisbino e Isabela Pompei Neves |
+
 ## O problema
 
 Muitos adultos brasileiros estudam inglês por anos e continuam travando:
@@ -48,6 +59,19 @@ Levantamento de 28/11/2026 em avaliações públicas (lojas de apps, Reclame Aqu
 ## Por que é uma oportunidade
 
 Os concorrentes explicam o erro de forma genérica, feita para o mundo todo. O erro de quem pensa em português tem padrões próprios (não ouviu o som, usou a regra de escrita do português, juntou as palavras). Um produto que entende esses padrões, e mede se a pessoa ainda acerta dias depois, atende uma necessidade que a categoria deixa de lado.
+
+## Mercado (TAM, SAM, SOM)
+
+O mercado é contado aqui em **pessoas**. A conta em reais depende do preço, que ainda é uma dúvida (D1 da [Matriz CSD](../discovery/matriz-csd.md)); ela entra quando o grupo decidir o [modelo de negócio](02-solucao-e-diferenciais.md#modelo-de-negócio).
+
+| Camada | Quem entra | Tamanho | Fonte |
+|---|---|---|---|
+| **TAM** (mercado total) | Brasileiros com 15 anos ou mais | Cerca de 163 milhões: 203.080.756 habitantes menos 40.129.261 com até 14 anos | [IBGE, Censo 2022](https://biblioteca.ibge.gov.br/visualizacao/periodicos/3102/cd_2022_populacao_idade_sexo_br.pdf) |
+| | Desses, poucos dizem saber inglês | 5,1% das pessoas com 16 anos ou mais dizem ter algum conhecimento do idioma (pesquisa de 2013 e 2014) **[validar]** | [British Council e Data Popular](https://www.britishcouncil.org.br/sites/default/files/demandas_de_aprendizagempesquisacompleta.pdf) |
+| **SAM** (o que o SkySpell alcança) | Adultos com celular e internet que querem aprender inglês | O filtro de acesso é conhecido: 90,5% das pessoas com 10 anos ou mais usaram a internet em 2025, e 89,8% têm celular. O filtro de **querer aprender** ainda não tem número confiável **[validar]** | [IBGE, PNAD Contínua TIC 2025](https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47408-proporcao-de-usuarios-da-internet-no-pais-ultrapassou-90-da-populacao-de-10-anos-ou-mais-em-2025) |
+| **SOM** (o que dá para conquistar) | A parte do SAM que o SkySpell consegue alcançar nos primeiros anos | A definir com o go-to-market, depois da validação **[validar]** | [Ato III · Crescimento](03-roadmap-e-crescimento.md#crescimento) |
+
+> O dado do British Council é o mais citado, mas é de 2014. Antes da Mentoria 01, procurar um número mais recente e com metodologia aberta (pendência EA-12).
 
 ## O que ainda precisamos provar
 
