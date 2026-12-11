@@ -76,6 +76,19 @@ flowchart TD
 
 Uma funcionalidade isolada, um app grande copia. O que protege o SkySpell é **o método somado aos dados de erros de brasileiros**, que só se acumulam com uso.
 
+## Modelo de negócio
+
+Ainda **não decidido**. Pela [ordem do trabalho](03-roadmap-e-crescimento.md#a-ordem-do-trabalho), preço e canais vêm depois da validação. O que já se sabe e o que falta responder:
+
+| Pergunta | O que já temos | Onde se resolve |
+|---|---|---|
+| **Quem paga?** A pessoa que estuda, ou também escolas e empresas? | O público é o adulto brasileiro. Ser complemento de curso ou caminho completo ainda é dúvida (D2) | Entrevistas |
+| **Quanto e como cobrar?** Existe versão grátis? | Dúvida D1. O KR4 testa se 3 de 8 pessoas aceitam pagar um valor simbólico **[validar]** | Fim da semana 4 do MVP |
+| **Quanto custa atender cada aluno?** | Dúvida D4: modelo de linguagem e avaliação de pronúncia | Protótipo de software, depois do MVP |
+| **Como cobrar sem repetir o que os usuários reclamam?** | Princípio já definido: avisar antes de renovar e cancelar em um toque ([Ato I](01-contexto-e-oportunidade.md#o-que-os-usuários-dos-concorrentes-reclamam)) | Já decidido |
+
+> Valores e preços não entram neste repositório público enquanto o grupo não decidir publicá-los.
+
 ## Pontos em aberto
 
 - **Tradução mental:** é um dos problemas, mas nada no escopo atual ataca isso diretamente. Definir o mecanismo ou não prometer. **[validar]**
