@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">SkySpell · Projeto do MBA Tera</title>
+  <desc id="d">Capa do projeto: SkySpell, app de inglês para adultos brasileiros, inspirado na alfabetização.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b4884"/>
+      <stop offset="1" stop-color="#1a7fd6"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#dcecfb" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#sky)"/>
+  <!-- letras caindo, como chuva -->
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" fill="#ffffff">
+    <text x="930" y="236" font-size="26" opacity="0.55">a</text>
+    <text x="972" y="270" font-size="22" opacity="0.40">b</text>
+    <text x="1010" y="226" font-size="30" opacity="0.65">c</text>
+    <text x="1052" y="262" font-size="24" opacity="0.45">d</text>
+    <text x="1090" y="232" font-size="26" opacity="0.55">e</text>
+    <text x="952" y="296" font-size="18" opacity="0.30">s</text>
+    <text x="1034" y="300" font-size="18" opacity="0.30">p</text>
+    <text x="1112" y="290" font-size="20" opacity="0.35">l</text>
+  </g>
+  <!-- nuvem -->
+  <g transform="translate(905 70)">
+    <path d="M40 120 C10 120 0 92 18 74 C8 46 36 24 62 36 C74 6 128 2 146 34 C176 22 214 44 206 78 C232 86 230 120 200 120 Z" fill="url(#glow)"/>
+    <circle cx="92" cy="78" r="7" fill="#0b4884"/>
+    <circle cx="140" cy="78" r="7" fill="#0b4884"/>
+    <path d="M100 98 Q116 110 132 98" stroke="#0b4884" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#ffffff">
+    <text x="64" y="74" font-size="16" font-weight="600" letter-spacing="2" opacity="0.85">MBA TERA · TURMA 9 · CASE EDTECH</text>
+    <text x="62" y="150" font-size="72" font-weight="800">SkySpell</text>
+    <text x="64" y="198" font-size="24" font-weight="500" opacity="0.95">Inglês para adultos brasileiros, inspirado na alfabetização.</text>
+    <text x="64" y="252" font-size="19" font-style="italic" opacity="0.85">"Os outros apps corrigem o seu inglês.</text>
+    <text x="64" y="280" font-size="19" font-style="italic" opacity="0.85">O SkySpell entende o erro de quem pensa em português."</text>
+  </g>
+</svg>
