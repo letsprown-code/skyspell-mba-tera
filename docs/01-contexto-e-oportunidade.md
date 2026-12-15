@@ -11,7 +11,7 @@
 | **Slogan** | A definir pelo grupo **[validar]** |
 | **Tema** | Case Edtech da Tera, com a abordagem de criar um produto novo |
 | **Etapa** | Discovery: entrevistas e preparação do MVP Mágico de Oz |
-| **Time** | Letícia Santana, Alonso Dias, Giselle Fernandes, Guilherme Jesuino, Marcel Felisbino, Isabela Pompei Neves e Thay |
+| **Time** | Letícia Santana, Alonso Dias, Giselle Fernandes, Guilherme Jesuino, Marcel Felisbino, Isabela Pompei Neves e Thaíne Oliveira |
 
 ## O problema
 
