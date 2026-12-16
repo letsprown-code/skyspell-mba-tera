@@ -31,6 +31,25 @@ O mesmo caminho no formato **Now / Next / Later**, que é o que a Tera pede:
 | **Next** (depois, se a decisão for seguir) | App PWA com ditado, diagnóstico do erro, Termômetro e Caderno de Erros; os níveis 2 e 3 da [arquitetura](arquitetura/README.md) | Decisão "seguir" na semana 5 |
 | **Later** (mais adiante) | Lojas de apps, avaliação de pronúncia por fonema e explicações com modelo de linguagem (D4) | App PWA em uso e custo por aluno conhecido |
 
+## O roadmap no calendário do curso
+
+O projeto passa por **seis mentorias coletivas** e termina no **Demoday**. Cada mentoria olha um ato do One Pager, então o roadmap do produto precisa chegar a cada uma com o material certo.
+
+| Marco do curso | Data | O que a mentoria vai cobrar | O que levamos | Etapa do produto **[validar]** |
+|---|---|---|---|---|
+| Encontro "Projeto: Aplicação prática de competências" | 13/01 | Apresentação do projeto do curso | — | Now: entrevistas |
+| **Mentoria 01** · Ato I: problema, contexto e oportunidade | 17/02 | Problema real e delimitado, evidências, suposições ainda não testadas | [Ato I](01-contexto-e-oportunidade.md) e [Matriz CSD](../discovery/matriz-csd.md) | Now: entrevistas |
+| **Mentoria 02** · Ato I: validação e profundidade | a definir pela Tera | Aprendizados das entrevistas, personas com dados, alternativas que o público já usa | Síntese das entrevistas | Now: entrevistas concluídas, MVP começando |
+| **Mentoria 03** · Ato II: proposta de valor e modelo de negócio | a definir pela Tera | Como a solução responde ao problema validado, diferenciais, monetização coerente com o público | [Ato II](02-solucao-e-diferenciais.md) | Now: MVP em andamento |
+| **Mentoria 04** · Ato II: validação, viabilidade e diferenciais | a definir pela Tera | Protótipo ou experiência testada com pessoas reais, feedbacks incorporados | Resultado do MVP (KR1 a KR4) e [protótipo](../design/prototipo/README.md) | Now: decisão da semana 5 |
+| **Mentoria 05** · Ato III: roadmap, crescimento e métricas | a definir pela Tera | O que entra no MVP e o que fica para depois, critérios de prioridade, canais, KPIs | Este Ato III atualizado | Next, se a decisão for seguir |
+| **Mentoria 06** · ensaio do pitch | a definir pela Tera | História coerente entre os três atos | Pitch | — |
+| **Demoday** | a definir pela Tera | Banca com especialistas | One Pager (cerca de 3 páginas) e apresentação de **8 minutos + 4 de perguntas** | — |
+
+**Ponto de atenção:** o MVP Mágico de Oz dura cerca de **6 semanas** (semana 0 a semana 5) e a Mentoria 04 espera ver testes com usuários. Por isso o MVP precisa começar a tempo de terminar antes dela. Quando a Tera divulgar as datas, ajustamos o início do MVP. **[validar]**
+
+Fonte: aulas "Introdução ao Projeto", "Mentorias Coletivas de Projeto" e "Perguntas Frequentes sobre o Projeto" da Tera. Datas conferidas na plataforma; as que faltam serão divulgadas pela facilitação da turma.
+
 ## MVP Mágico de Oz
 
 Um MVP **manual**: a pessoa vive a experiência do SkySpell, mas o trabalho por trás é feito pelo time. Não tem app; tem WhatsApp, áudios e uma planilha. Arquitetura em [arquitetura/](arquitetura/README.md).
