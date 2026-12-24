@@ -8,6 +8,7 @@ Aqui fica o que **ainda está em discussão**: hipóteses, entrevistas, rascunho
 |---|---|
 | [matriz-csd.md](matriz-csd.md) | Certezas, suposições e dúvidas, e como testar cada suposição |
 | [roteiro-de-entrevista.md](roteiro-de-entrevista.md) | Roteiro das entrevistas de Discovery (20 a 30 min) |
+| [fundamentacao-cientifica.md](fundamentacao-cientifica.md) | Base acadêmica das técnicas do SkySpell, com o limite de cada estudo e o que testar no MVP |
 | [em-aberto.md](em-aberto.md) | Pendências e pontos marcados **[validar]** |
 | `entrevistas/` | Sínteses das entrevistas, **sem dados pessoais** (ver abaixo) |
 
