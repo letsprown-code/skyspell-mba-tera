@@ -32,6 +32,7 @@ A ordem vem do que o MBA da Tera ensina: descobrir antes de construir. Por isso 
 | ↳ [Ato I · Contexto e oportunidade](docs/01-contexto-e-oportunidade.md) | Resumo executivo, problema, público, mercado e concorrentes |
 | ↳ [Ato II · Solução e diferenciais](docs/02-solucao-e-diferenciais.md) | Método, diagnóstico, Termômetro, pilares e modelo de negócio |
 | ↳ [Ato III · Roadmap e crescimento](docs/03-roadmap-e-crescimento.md) | Ordem do trabalho, roadmap Now/Next/Later, MVP, North Star, OKR e métricas financeiras |
+| ↳ [Cronograma](docs/cronograma.md) | Marcos por mentoria até o Demoday, reuniões do grupo e tarefas da semana |
 | ↳ [Arquitetura (C4)](docs/arquitetura/README.md) | Por que a arquitetura começa pelo MVP, contexto, containers, fluxo dinâmico em raias e o app (hipótese) |
 | ↳ [Decisões e ADRs](docs/decisoes/README.md) | O que foi decidido, quando e por quê |
 | [discovery/](discovery/README.md) | O que está em discussão: Matriz CSD, roteiro de entrevista e pendências |

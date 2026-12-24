@@ -14,13 +14,14 @@ A documentação segue os três atos do One Pager da Tera:
 
 | Também aqui | O que tem |
 |---|---|
+| [Cronograma](cronograma.md) | Marcos por mentoria até o Demoday, reuniões do grupo e tarefas da semana |
 | [Arquitetura](arquitetura/README.md) | Modelo C4: por que começa pelo MVP, como as etapas cruzam com os níveis, contexto, containers, fluxo dinâmico em raias e o app (hipótese) |
 | [Decisões](decisoes/README.md) | Registro de decisões e ADRs |
 | [Glossário](glossario.md) | Os termos do produto |
 
 ## O que a Tera vai avaliar
 
-**Entrega:** um One Pager de cerca de 3 páginas e um pitch no **Demoday**, com 8 minutos de apresentação e 4 de perguntas da banca. O prazo, a forma de envio e a data do Demoday ainda serão informados pela facilitação da turma.
+**Entrega:** um One Pager de cerca de 3 páginas e um pitch no **Demoday**, com 8 minutos de apresentação e 4 de perguntas da banca. O prazo, a forma de envio e a data do Demoday ainda serão informados pela facilitação da turma. O que fazer até lá está no [cronograma](cronograma.md).
 
 | Ato | O que a Tera pede | Onde está | Situação |
 |---|---|---|---|
